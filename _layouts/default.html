@@ -145,6 +145,9 @@ gtag('config', 'G-K95ENNDT6F', {
 <link rel="stylesheet" href="{{ '/assets/css/post.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
 <link rel="stylesheet" href="{{ '/assets/css/credits.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
 {% endif %}
+{% if page.layout == 'recipe' or page.layout == 'recipe-index' %}
+<link rel="stylesheet" href="{{ '/assets/css/recipes.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
+{% endif %}
 </head>
 <body class="{% if page.layout == 'post' %}single{% elsif page.new_wave %}blog new-wave-page{% elsif page.archive %}blog archive-page{% elsif paginator or page.url == '/' %}blog{% endif %}">
 <div id="page" class="hfeed site-shell">
@@ -194,4 +197,7 @@ gtag('config', 'G-K95ENNDT6F', {
 <script defer src="{{ '/assets/js/lightbox.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}"></script>
 {% endif %}
 <script defer data-search-version="{{ site.time | date: '%Y%m%d%H%M%S' }}" src="{{ '/assets/js/search.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}"></script>
+{% if page.layout == 'recipe' %}
+<script defer src="{{ '/assets/js/recipes.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}"></script>
+{% endif %}
 </body></html>
