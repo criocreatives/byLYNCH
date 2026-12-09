@@ -145,3 +145,46 @@ These revisions are historical references, **not** instructions to reset product
 For selective rollback, create a new staging branch and use a scoped `git revert` or targeted file restoration, then rerun the checks. Avoid force-pushing production or wholesale restoration of old encrypted assets.
 
 Historical WordPress exports, old encrypted release packages and original external assets must not be uploaded to the public site as a side effect of maintenance.
+
+
+## Recipes
+
+The recipe directory lives at `/recipes/`. It is independent of the photography archive. Each recipe is a regular Jekyll page using the dedicated `recipe` layout, not a dated post. The index automatically lists all pages with that layout. Both layouts reuse the site shell, brand and SEO metadata.
+
+To add a recipe:
+
+- Choose a lowercase, hyphenated slug and create `_data/recipes/<slug>.json` and `recipes/<slug>/index.html`.
+- Copy the front matter structure from the existing brisket page. Set the matching `recipe_id`, title, description, recipe date and permalink. Keep `exclude_ads: true`.
+- Use the JSON structure below. Keep ingredient order and step IDs stable so saved cooking progress remains valid. Use author-approved HTML fragments for formatted instructions, notes and illustrations. Photos can use local asset URLs or embedded image data. Do not generate a new stylesheet, script or full HTML page for each recipe.
+
+```json
+{
+  "metrics": [{"label": "Oven", "value": "180°C"}],
+  "hero": {"src": "/assets/recipes/example.jpg", "alt": "Actual recipe photograph", "caption": ""},
+  "start_html": "Preparation instructions.",
+  "ingredients": [{"title": "Main ingredients", "items": [{"name": "Ingredient", "amount": "100 g"}]}],
+  "ingredient_note_html": "",
+  "sections": [
+    {
+      "id": "method",
+      "title": "Method",
+      "timing": "20 minutes",
+      "before_html": "",
+      "steps": [
+        {
+          "id": "0",
+          "title": "First step",
+          "body_html": "<p>Instructions.</p>",
+          "timers": [{"minutes": 20, "label": "Cook", "button": "Set 20 min timer"}]
+        }
+      ],
+      "after_html": ""
+    }
+  ],
+  "presets": [{"minutes": 20, "label": "Cook", "button": "Cook · 20m"}],
+  "references": []
+}
+```
+
+The hero, metrics, notes, preset timers and references are optional. Ingredient groups may include `note_html`. Each section has a unique ID and a steps array (which can be empty for storage, serving or reference notes). The shared script provides persistent checklists, step tracking, text sizing, a custom timer, presets, pause/resume and reset. Cooking state is scoped by recipe ID on the current browser. The build checks validate data-to-page matching, ingredient/step/timer counts, navigation, canonical URLs, sitemap inclusion, asset loading and photo-post isolation.
+
