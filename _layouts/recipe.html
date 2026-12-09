@@ -1,0 +1,83 @@
+---
+layout: default
+---
+{% assign recipe = site.data.recipes[page.recipe_id] %}
+<main class="recipe-page" id="main-content" data-recipe-key="{{ page.recipe_id | escape }}">
+  <nav class="recipe-breadcrumb" aria-label="Breadcrumb"><a href="{{ '/recipes/' | relative_url }}">Recipes</a> <span aria-hidden="true">/</span> <span aria-current="page">{{ page.title | escape }}</span></nav>
+  <header class="recipe-header">
+    <div>
+      <h1 id="recipe-title">{{ page.title | escape }}</h1>
+      <p class="recipe-lead">{{ page.description | escape }}</p>
+      {% if page.recipe_date %}<p class="recipe-meta"><time datetime="{{ page.recipe_date | date: '%Y-%m-%d' }}">{{ page.recipe_date | date: '%-d %B %Y' }}</time></p>{% endif %}
+      {% if recipe.metrics.size > 0 %}<dl class="recipe-metrics">{% for metric in recipe.metrics %}<div><dt>{{ metric.label | escape }}</dt><dd>{{ metric.value | escape }}</dd></div>{% endfor %}</dl>{% endif %}
+    </div>
+    {% if recipe.hero.src %}<figure class="recipe-hero-photo"><img src="{{ recipe.hero.src }}" alt="{{ recipe.hero.alt | escape }}" decoding="async">{% if recipe.hero.caption %}<figcaption>{{ recipe.hero.caption | escape }}</figcaption>{% endif %}</figure>{% endif %}
+  </header>
+  <div class="recipe-toolbar">
+    <nav aria-label="Recipe sections"><a href="#ingredients">Ingredients</a>{% for section in recipe.sections %}<a href="#{{ section.id | escape }}">{{ section.title | escape }}</a>{% endfor %}</nav>
+    <button type="button" class="recipe-button" data-text-size aria-pressed="false" hidden>Larger text</button>
+  </div>
+  {% if recipe.start_html %}<div class="recipe-note">{{ recipe.start_html }}</div>{% endif %}
+  <div class="recipe-columns">
+    <div class="recipe-content">
+      <section class="recipe-section" id="ingredients" aria-labelledby="ingredients-title">
+        <h2 id="ingredients-title">Ingredients</h2>
+        <div class="recipe-ingredients">{% for group in recipe.ingredients %}
+          {% assign group_index = forloop.index0 %}
+          <div class="recipe-ingredient-group">
+            <h3>{{ group.title | escape }}</h3>
+            {% for ingredient in group.items %}
+              <label class="recipe-ingredient"><input type="checkbox" data-ingredient="{{ group_index }}-{{ forloop.index0 }}"><span>{{ ingredient.name | escape }}</span><strong>{{ ingredient.amount | escape }}</strong></label>
+            {% endfor %}
+            {% if group.note_html %}<p>{{ group.note_html }}</p>{% endif %}
+          </div>
+        {% endfor %}</div>
+        {% if recipe.ingredient_note_html %}<div class="callout">{{ recipe.ingredient_note_html }}</div>{% endif %}
+      </section>
+      {% assign step_number = 0 %}
+      {% for section in recipe.sections %}
+        <section class="recipe-section" id="{{ section.id | escape }}" aria-labelledby="{{ section.id | escape }}-title">
+          <header class="recipe-section-header"><h2 id="{{ section.id | escape }}-title">{{ section.title | escape }}</h2>{% if section.timing and section.timing != '' %}<p class="recipe-meta">{{ section.timing | escape }}</p>{% endif %}</header>
+          {{ section.before_html }}
+          {% if section.steps.size > 0 %}
+          <ol class="recipe-steps">
+            {% for step in section.steps %}
+            {% assign step_number = step_number | plus: 1 %}
+            <li class="recipe-step" data-step="{{ step.id | escape }}">
+              <span class="recipe-step-number" aria-hidden="true">{{ step_number }}</span>
+              <div><h3>{{ step.title | escape }}</h3>{{ step.body_html }}
+                <div class="recipe-step-actions" data-enhanced hidden>
+                  {% for timer in step.timers %}<button type="button" class="recipe-button recipe-timer-button" data-minutes="{{ timer.minutes }}" data-label="{{ timer.label | escape }}">{{ timer.button | escape }}</button>{% endfor %}
+                  <button type="button" class="recipe-button" data-complete aria-pressed="false">Mark done</button>
+                </div>
+              </div>
+            </li>
+            {% endfor %}
+          </ol>
+          {% endif %}
+          {{ section.after_html }}
+        </section>
+      {% endfor %}
+      {% if recipe.references.size > 0 %}<section class="recipe-section recipe-references"><h2>References</h2><ul>{% for reference in recipe.references %}<li><a href="{{ reference.url | escape }}" rel="noopener noreferrer">{{ reference.label | escape }}</a></li>{% endfor %}</ul></section>{% endif %}
+      <p class="recipe-return"><a href="{{ '/recipes/' | relative_url }}">All recipes</a> <a href="#recipe-title">Back to top</a></p>
+    </div>
+    <aside class="recipe-tools" id="recipe-tools" aria-label="Kitchen tools" data-enhanced hidden>
+      <section class="recipe-timer" aria-labelledby="timer-heading">
+        <h2 id="timer-heading">Kitchen timer</h2>
+        <div class="recipe-clock" data-clock role="timer" aria-live="off">00:00</div>
+        <p data-timer-label aria-live="polite">Choose a timer</p>
+        {% if recipe.presets.size > 0 %}<div class="recipe-presets">{% for timer in recipe.presets %}<button type="button" class="recipe-button" data-minutes="{{ timer.minutes }}" data-label="{{ timer.label | escape }}">{{ timer.button | escape }}</button>{% endfor %}</div>{% endif %}
+        <div class="recipe-custom-timer"><label for="recipe-minutes">Minutes</label><input id="recipe-minutes" type="number" min="1" max="1440" step="1" value="10"><button type="button" class="recipe-button" data-custom-timer>Start</button></div>
+        <div class="recipe-timer-controls"><button type="button" class="recipe-button" data-pause disabled>Pause</button><button type="button" class="recipe-button" data-clear disabled>Clear</button></div>
+        <p class="recipe-tool-note">One timer at a time. Reloading preserves it, but device sleep may delay the alert.</p>
+      </section>
+      <section class="recipe-progress" aria-labelledby="progress-heading">
+        <h2 id="progress-heading">Progress</h2>
+        <p data-progress-text aria-live="polite">0 of {{ step_number }} steps</p>
+        <progress data-progress value="0" max="{{ step_number | at_least: 1 }}" aria-label="Completed recipe steps"></progress>
+        <button type="button" class="recipe-button" data-reset>Reset checkmarks</button>
+      </section>
+    </aside>
+  </div>
+  <a class="recipe-mobile-timer" href="#recipe-tools" data-enhanced hidden>Timer <span data-mini-clock>00:00</span></a>
+</main>
