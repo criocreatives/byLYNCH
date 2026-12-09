@@ -612,6 +612,65 @@ from editorial_checks import check_editorial
 check_editorial(ROOT=ROOT, SITE=SITE, check=check, rendered=rendered,
                 inspect=inspect, post_urls=post_urls, archive_html=archive_html, flagged=flagged, people_data=people_data)
 
+# Recipes have a separate data-driven layout and must never enter the photo archive.
+recipe_dir_html, recipe_dir = inspect("/recipes/")
+check(recipe_dir.headings.count("h1") == 1, "Recipe directory requires one H1")
+check('class="recipe-directory"' in recipe_dir_html, "Recipe directory layout missing")
+check('/assets/css/recipes.css' in recipe_dir_html, "Recipe directory stylesheet missing")
+check('adsbygoogle.js' not in recipe_dir_html, "Recipe directory must remain ad-free")
+recipe_data = ROOT / "_data" / "recipes"
+recipe_paths = sorted((ROOT / "recipes").glob("*/index.html"))
+check(bool(recipe_paths), "No recipe pages found")
+recipe_ids = set()
+for path in recipe_paths:
+    slug = path.parent.name
+    url = "/recipes/" + slug + "/"
+    front = path.read_text(encoding="utf-8")
+    check("layout: recipe\n" in front, slug + ": wrong recipe layout")
+    check("recipe_id: " + slug + "\n" in front, slug + ": mismatched recipe ID")
+    check("permalink: " + url + "\n" in front, slug + ": mismatched permalink")
+    recipe_ids.add(slug)
+    data_path = recipe_data / (slug + ".json")
+    check(data_path.is_file(), slug + ": missing recipe data")
+    if not data_path.is_file():
+        continue
+    data = json.loads(data_path.read_text(encoding="utf-8"))
+    recipe_html, recipe = inspect(url)
+    check(recipe.headings.count("h1") == 1, slug + ": requires exactly one H1")
+    check(recipe_html.count('id="page"') == 1 and 'class="site-header"' in recipe_html and
+          'class="site-footer"' in recipe_html, slug + ": shared site shell missing")
+    check('data-recipe-key="' + slug + '"' in recipe_html, slug + ": missing recipe key")
+    check('/assets/css/recipes.css' in recipe_html and '/assets/js/recipes.js' in recipe_html,
+          slug + ": shared recipe assets missing")
+    check('/assets/js/post.js' not in recipe_html and 'adsbygoogle.js' not in recipe_html,
+          slug + ": unexpected photo-post code or ads")
+    check('href="' + url + '"' in recipe_dir_html, slug + ": missing directory link")
+    check('href="/recipes/"' in recipe_html, slug + ": missing return link")
+    check(BASE + url in locs, slug + ": missing sitemap entry")
+    steps = [step for section in data["sections"] for step in section["steps"]]
+    step_ids = [str(step["id"]) for step in steps]
+    check(len(step_ids) == len(set(step_ids)) and bool(step_ids), slug + ": invalid step IDs")
+    check(len(re.findall(r'\bdata-step="[^"]+"', recipe_html)) == len(steps),
+          slug + ": rendered step count mismatch")
+    ingredients = sum(len(group["items"]) for group in data["ingredients"])
+    check(len(re.findall(r'\bdata-ingredient="[^"]+"', recipe_html)) == ingredients,
+          slug + ": rendered ingredient count mismatch")
+    timers = len(data.get("presets", [])) + sum(len(step.get("timers", [])) for step in steps)
+    check(len(re.findall(r'\bdata-minutes="\d+"', recipe_html)) == timers,
+          slug + ": rendered timer count mismatch")
+    section_ids = [section["id"] for section in data["sections"]]
+    check(len(section_ids) == len(set(section_ids)), slug + ": duplicate section IDs")
+    for section_id in section_ids:
+        check('id="' + section_id + '"' in recipe_html and 'href="#' + section_id + '"' in recipe_html,
+              slug + ": missing section or navigation target " + section_id)
+check(recipe_ids == {p.stem for p in recipe_data.glob("*.json")}, "Recipe pages and data do not match")
+import subprocess
+try:
+    subprocess.run(["node", "--check", str(ROOT / "assets/js/recipes.js")], check=True)
+except (OSError, subprocess.CalledProcessError):
+    check(False, "Recipe JavaScript syntax check failed or Node is unavailable")
+
+
 if errors:
     print("\n".join("FAIL: " + error for error in errors), file=sys.stderr)
     sys.exit(1)
