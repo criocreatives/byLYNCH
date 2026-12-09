@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<main class="recipe-directory" id="main-content">
+  <h1>{{ page.title | escape }}</h1>
+  {% assign recipes = site.pages | where: "layout", "recipe" | sort: "title" %}
+  {% if recipes.size > 0 %}<ul class="recipe-list">
+    {% for item in recipes %}
+      {% assign details = site.data.recipes[item.recipe_id] %}
+      <li><article>
+        <h2><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></h2>
+        <p>{{ item.description | escape }}</p>
+        {% if item.recipe_date %}<time class="recipe-meta" datetime="{{ item.recipe_date | date: '%Y-%m-%d' }}">{{ item.recipe_date | date: '%-d %B %Y' }}</time>{% endif %}
+      </article></li>
+    {% endfor %}
+  </ul>{% else %}<p>No recipes yet.</p>{% endif %}
+</main>
