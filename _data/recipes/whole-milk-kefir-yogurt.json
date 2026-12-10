@@ -1,0 +1,269 @@
+{
+  "metrics": [
+    {
+      "label": "Whole milk",
+      "value": "1 litre"
+    },
+    {
+      "label": "Kefir starter",
+      "value": "2–3 tbsp"
+    },
+    {
+      "label": "Milk heat",
+      "value": "85°C · 15–20 min"
+    },
+    {
+      "label": "Ferment",
+      "value": "8–10 h · observed"
+    },
+    {
+      "label": "Chill",
+      "value": "About 4 h"
+    },
+    {
+      "label": "Cold strain",
+      "value": "4 h or longer"
+    }
+  ],
+  "hero": {
+    "src": "https://images.pexels.com/photos/10809259/pexels-photo-10809259.jpeg?auto=compress&amp;w=1080",
+    "alt": "Plain thick yogurt in a rustic ceramic bowl",
+    "caption": "Serving inspiration · Pexels stock photograph, not this batch"
+  },
+  "start_html": "<strong>My method.</strong> Heat the milk, cool it quickly in an ice bath, add a little finished milk kefir, then ferment, chill and strain. I use fresh kefir or freeze the leftovers in tablespoon-sized cubes before they spoil. This is my personal method; its 8–10-hour fermentation window is not a validated food-safety schedule.",
+  "ingredients": [
+    {
+      "title": "Milk and starter",
+      "items": [
+        {
+          "name": "Pasteurized whole milk",
+          "amount": "1 litre"
+        },
+        {
+          "name": "Plain finished milk kefir, fresh",
+          "amount": "2–3 tbsp"
+        },
+        {
+          "name": "Or frozen fresh kefir (approximately 1 tbsp per cube)",
+          "amount": "2–3 cubes instead"
+        }
+      ],
+      "note_html": "Fresh and frozen refer to finished cultured milk kefir, not kefir grains. Use one of the two starter options. Frozen starter can be less active."
+    },
+    {
+      "title": "Optional lactose reduction",
+      "items": [
+        {
+          "name": "Food-suitable lactase powder, dosed according to product directions",
+          "amount": "Optional"
+        }
+      ],
+      "note_html": "Skip it if you do not have it. Lactase may reduce lactose, but neither lactase nor fermentation guarantees a completely lactose-free result without testing."
+    }
+  ],
+  "ingredient_note_html": "<strong>Equipment:</strong> saucepan, thermometer, larger pot or bowl for an ice bath, clean fine-mesh strainer, covered food-grade plastic tub or glass container, collection bowl, coffee filter or clean cheesecloth, refrigerator, and a calibrated food pH meter suitable for dairy. Clean and sanitize all food-contact equipment.",
+  "sections": [
+    {
+      "id": "heat-cool",
+      "title": "Heat and cool the milk",
+      "timing": "85°C · 15–20 min, then an ice bath",
+      "before_html": "<p class=\"sectionintro\">The warm hold changes the milk proteins to help produce a thicker texture. Stir gently and avoid scorching.</p>",
+      "steps": [
+        {
+          "id": "0",
+          "title": "Prepare your equipment",
+          "body_html": "<p>Clean and sanitize the saucepan, thermometer, fine strainer and covered food-grade tub. Use <strong>1 litre of pasteurized whole milk</strong>. Fill a larger pot with cold water and ice for cooling.</p>",
+          "timers": []
+        },
+        {
+          "id": "1",
+          "title": "Hold the milk around 85°C",
+          "body_html": "<p>Heat the milk to <strong>85°C</strong>. Once at temperature, gently maintain it for <strong>15–20 minutes</strong>, stirring regularly. Avoid a vigorous boil.</p>",
+          "timers": [
+            {
+              "minutes": 15,
+              "label": "Milk heating hold",
+              "button": "Heat · 15m"
+            },
+            {
+              "minutes": 20,
+              "label": "Extended heating hold",
+              "button": "Heat · 20m"
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "title": "Cool to 35°C",
+          "body_html": "<p>Place the milk pot inside the larger ice-water bath and stir to cool it quickly. Keep ice water out of the milk. Remove the pot from the bath when the milk is around <strong>35°C</strong>.</p>",
+          "timers": []
+        }
+      ],
+      "after_html": ""
+    },
+    {
+      "id": "culture",
+      "title": "Add kefir and transfer",
+      "timing": "35°C to start; around 30°C if the cubes cool it",
+      "before_html": "<p class=\"sectionintro\">Add finished kefir, not kefir grains. The optional lactase is independent of whether you use fresh or frozen starter.</p>",
+      "steps": [
+        {
+          "id": "3",
+          "title": "Stir in 2–3 tablespoons of kefir",
+          "body_html": "<p>Use <strong>2–3 tbsp fresh plain milk kefir</strong>, or <strong>2–3 frozen kefir cubes</strong> of roughly one tablespoon each. Stir gently until any frozen starter melts. Freeze surplus kefir while it is fresh, not after it begins to spoil.</p>",
+          "timers": []
+        },
+        {
+          "id": "4",
+          "title": "Add lactase if using it",
+          "body_html": "<p>Stir in a food-suitable lactase powder only if you have it and according to the manufacturer's dose and temperature directions. <strong>Skip this step if you have none.</strong> Even when added, the finished yogurt is not confirmed lactose-free.</p>",
+          "timers": []
+        },
+        {
+          "id": "5",
+          "title": "Warm gently if it drops below 30°C",
+          "body_html": "<p>If the frozen cubes cool the mixture below <strong>30°C</strong>, gently warm it back toward 30°C. A warm-water bath and stirring help avoid hot spots that can damage the living culture.</p>",
+          "timers": []
+        },
+        {
+          "id": "6",
+          "title": "Strain out scalded bits and transfer",
+          "body_html": "<p>Pour the mixture through a clean fine-mesh strainer into a clean food-grade plastic or glass container to remove any skin or scalded milk solids. Cover to keep contamination out, without allowing pressure to build.</p>",
+          "timers": []
+        }
+      ],
+      "after_html": ""
+    },
+    {
+      "id": "ferment",
+      "title": "Ferment and chill",
+      "timing": "8–10 h observed · 4 h refrigerated",
+      "before_html": "<p class=\"sectionintro\">The time is how long this batch is usually left out. Starter activity and room temperature vary; a measured acidity check is necessary.</p>",
+      "steps": [
+        {
+          "id": "7",
+          "title": "Ferment and verify acidity",
+          "body_html": "<p>Leave the covered container at the ambient temperature used for your method for about <strong>8–10 hours</strong>, protected from contamination. Before treating it as finished, verify <strong>pH 4.6 or below</strong> with a calibrated dairy-appropriate pH meter. This combination of starter quantity, temperature and time is a <strong>personal, unvalidated method</strong>. Thickening, smell and elapsed time do not prove safety. If safe acidification cannot be established, do not serve the batch.</p>",
+          "timers": [
+            {
+              "minutes": 480,
+              "label": "8-hour observation only; still check pH",
+              "button": "Check · 8h"
+            },
+            {
+              "minutes": 600,
+              "label": "10-hour observation only; still check pH",
+              "button": "Check · 10h"
+            }
+          ]
+        },
+        {
+          "id": "8",
+          "title": "Refrigerate for about four hours",
+          "body_html": "<p>After sufficient acidification is verified, promptly refrigerate the covered container at <strong>4°C or colder</strong> for approximately <strong>4 hours</strong>.</p>",
+          "timers": [
+            {
+              "minutes": 240,
+              "label": "Initial chilling",
+              "button": "Chill · 4h"
+            }
+          ]
+        }
+      ],
+      "after_html": ""
+    },
+    {
+      "id": "strain",
+      "title": "Strain for your preferred thickness",
+      "timing": "4 h refrigerated · longer for thicker yogurt",
+      "before_html": "<p class=\"sectionintro\">I use a coffee filter in a strainer. Cheesecloth is another option. Keep the whole setup inside the fridge while it drains.</p>",
+      "steps": [
+        {
+          "id": "9",
+          "title": "Prepare a lined strainer",
+          "body_html": "<p>Place a clean strainer over a deep bowl with room for the whey underneath. Line the strainer with a <strong>coffee filter</strong> or several layers of clean fine-weave <strong>cheesecloth</strong>. Spoon the chilled yogurt into the filter and cover it.</p>",
+          "timers": []
+        },
+        {
+          "id": "10",
+          "title": "Drain in the fridge for about four hours",
+          "body_html": "<p>Set the whole strainer-and-bowl assembly <strong>inside the refrigerator</strong> at 4°C or colder. Strain for approximately <strong>4 hours</strong>. Leave it longer for a thicker, firmer result. Ensure the whey does not rise up and touch the filter.</p>",
+          "timers": [
+            {
+              "minutes": 240,
+              "label": "Refrigerated straining",
+              "button": "Strain · 4h"
+            }
+          ]
+        },
+        {
+          "id": "11",
+          "title": "Transfer and store cold",
+          "body_html": "<p>Spoon the strained yogurt into a clean covered tub. Keep refrigerated at <strong>4°C or colder</strong> and use clean utensils to serve. Yield varies with straining time.</p>",
+          "timers": []
+        }
+      ],
+      "after_html": ""
+    },
+    {
+      "id": "notes",
+      "title": "Notes and safety",
+      "timing": "Read before preparing",
+      "before_html": "<div class=\"callout\"><h3>Acidity and food safety</h3><p>Heating milk to 85°C helps the texture, but does not guarantee safe later fermentation. With a small amount of fresh or frozen finished kefir, acidification can vary. A calibrated pH reading of <strong>4.6 or lower</strong> is an important safety checkpoint, and the fermentation temperature/time combination should be validated. This personal 8–10-hour procedure is not established as a safe standard recipe. Do not consume the batch if adequate, timely acidification cannot be confirmed.</p></div><p><strong>Lactose:</strong> If you skip lactase, the yogurt still contains lactose. Even if you use lactase, the remaining lactose content is unknown without measurement, so this preparation is not advertised as lactose-free.</p><p><strong>Straining:</strong> Always do the four-hour (or longer) strain inside the refrigerator rather than leaving the yogurt on the counter.</p>",
+      "steps": [],
+      "after_html": ""
+    },
+    {
+      "id": "schedule",
+      "title": "When to do what",
+      "timing": "Kitchen timeline",
+      "before_html": "<dl class=\"schedule\"><dt>Heat</dt><dd>1 litre milk to 85°C; hold <strong>15–20 min</strong>.</dd><dt>Cool</dt><dd>Ice-water bath down to <strong>35°C</strong>.</dd><dt>Add culture</dt><dd><strong>2–3 tbsp</strong> fresh kefir or 2–3 frozen tablespoon cubes; optional lactase. If below 30°C, warm gently toward 30°C.</dd><dt>Transfer</dt><dd>Fine-strain into clean plastic or glass container, then cover.</dd><dt>Ferment</dt><dd><strong>8–10 h observed</strong>; check acidity, do not rely on the clock alone.</dd><dt>Chill</dt><dd>Approximately <strong>4 h</strong> in the refrigerator after verified acidification.</dd><dt>Strain</dt><dd>About <strong>4 h in the refrigerator</strong>, longer for firmer yogurt.</dd><dt>Store</dt><dd>Covered at 4°C or colder.</dd></dl>",
+      "steps": [],
+      "after_html": ""
+    }
+  ],
+  "presets": [
+    {
+      "minutes": 15,
+      "label": "Heating hold",
+      "button": "Heat · 15m"
+    },
+    {
+      "minutes": 480,
+      "label": "Fermentation observation; pH required",
+      "button": "Check · 8h"
+    },
+    {
+      "minutes": 240,
+      "label": "Refrigerator chill",
+      "button": "Chill · 4h"
+    },
+    {
+      "minutes": 240,
+      "label": "Cold straining",
+      "button": "Strain · 4h"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://extension.usu.edu/preserve-the-harvest/fermented-yogurt",
+      "label": "Utah State University Extension · Homemade Fermented Yogurt"
+    },
+    {
+      "url": "https://extension.usu.edu/preserve-the-harvest/research/tips-to-safely-ferment-at-home",
+      "label": "Utah State University Extension · Fermentation safety and pH checks"
+    },
+    {
+      "url": "https://nutritionsource.hsph.harvard.edu/food-features/yogurt/",
+      "label": "Harvard Nutrition Source · Strain yogurt under refrigeration"
+    },
+    {
+      "url": "https://www.bccdc.ca/resource-gallery/Documents/Educational%20Materials/EH/FPS/Food/Fermented/Fermented_Foods_Guidance-3.12_Kefir.pdf",
+      "label": "BC Centre for Disease Control · Milk kefir process guidance"
+    },
+    {
+      "url": "https://www.pexels.com/photo/white-ceramic-bowl-filled-with-yogurt-10809259/",
+      "label": "Photo credit · elif tekkaya (Pexels); illustrative stock photo"
+    }
+  ]
+}
