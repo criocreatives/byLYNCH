@@ -40,15 +40,11 @@
           "amount": "1 litre"
         },
         {
-          "name": "Plain finished milk kefir, fresh",
-          "amount": "2–3 tbsp"
-        },
-        {
-          "name": "Or frozen fresh kefir (approximately 1 tbsp per cube)",
-          "amount": "2–3 cubes instead"
+          "name": "Finished plain milk kefir with live cultures, fresh or frozen",
+          "amount": "2–3 tbsp or 2–3 cubes"
         }
       ],
-      "note_html": "Fresh and frozen refer to finished cultured milk kefir, not kefir grains. Use one of the two starter options. Frozen starter can be less active."
+      "note_html": "Use either 2–3 tbsp fresh milk kefir or 2–3 frozen tablespoon-sized portions of finished kefir. These are alternatives, not two separate ingredients. Freeze extra kefir while it is fresh."
     },
     {
       "title": "Optional lactose reduction",
