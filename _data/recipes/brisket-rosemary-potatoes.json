@@ -139,7 +139,7 @@
       "id": "brisket",
       "title": "Sear, then braise",
       "timing": "150°C · approximately 2½–3½ hours",
-      "before_html": "<p class=\"sectionintro\">Your ridged pan builds colour; the covered 8×8 glass dish tenderises the beef. The target is fork-tender meat that still holds together for slicing.</p>\n      <p class=\"minor\">Reference photos only. In your 8×8 dish, place the sliced onions underneath the seasoned beef before braising.</p>",
+      "before_html": "<p class=\"sectionintro\">Your ridged pan builds colour; the covered 8×8 glass dish tenderises the beef. The target is fork-tender meat that still holds together for slicing.</p>",
       "steps": [
         {
           "id": "0",
@@ -220,7 +220,7 @@
       "id": "potatoes",
       "title": "Crispy rosemary potatoes",
       "timing": "Boil 8–10 min · roast 220°C for 25–35 min",
-      "before_html": "<p class=\"sectionintro\">Start the prep when the beef is nearly fork-tender. You only need the oven for the potatoes once the beef comes out.</p>\n      <p class=\"minor\">After parboiling, shake gently to roughen the surfaces.</p>\n      <p class=\"minor\">Roast on a metal tray, not in the glass braising dish.</p>",
+      "before_html": "<p class=\"sectionintro\">Start the prep when the beef is nearly fork-tender. You only need the oven for the potatoes once the beef comes out.</p>",
       "steps": [
         {
           "id": "9",
@@ -356,22 +356,6 @@
     {
       "url": "https://ask.fsis.usda.gov/article/How-do-I-reheat-leftovers-safely",
       "label": "USDA reheating temperatures"
-    },
-    {
-      "url": "https://www.pexels.com/photo/fresh-meat-on-wooden-chopping-board-4765653/",
-      "label": "Photo credit · Raw beef · Maxi Gagliano (Pexels)"
-    },
-    {
-      "url": "https://www.pexels.com/photo/delicious-cooked-steak-with-onions-in-pot-37548414/",
-      "label": "Photo credit · Beef and onions · Sergej (Pexels)"
-    },
-    {
-      "url": "https://www.pexels.com/photo/close-up-of-freshly-boiled-potatoes-32489640/",
-      "label": "Photo credit · Boiled potatoes · Oleh Korzh (Pexels)"
-    },
-    {
-      "url": "https://www.pexels.com/photo/roasted-potato-wedges-with-herbs-on-baking-tray-38950968/",
-      "label": "Photo credit · Roasted potatoes · Lena Netkach (Pexels)"
     }
   ]
 }
