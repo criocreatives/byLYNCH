@@ -9,11 +9,13 @@ layout: default
       {% for item in recipes %}
         {% assign details = site.data.recipes[item.recipe_id] %}
         {% assign card_title = item.title | capitalize | escape %}
+        {% assign card_image_src = details.hero.src %}
+        {% assign card_image_alt = details.hero.alt %}
         {% include media_card.html
           url=item.url
           title=card_title
-          image_src=details.hero.src
-          image_alt=details.hero.alt
+          image_src=card_image_src
+          image_alt=card_image_alt
           summary=item.description
           action_label="View recipe"
           priority=forloop.first
