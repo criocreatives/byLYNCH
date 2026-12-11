@@ -617,7 +617,9 @@ recipe_dir_html, recipe_dir = inspect("/recipes/")
 check(recipe_dir.headings.count("h1") == 1, "Recipe directory requires one H1")
 check('class="recipe-directory"' in recipe_dir_html, "Recipe directory layout missing")
 check('/assets/css/recipes.css' in recipe_dir_html, "Recipe directory stylesheet missing")
-check('adsbygoogle.js' not in recipe_dir_html, "Recipe directory must remain ad-free")
+recipe_grid_slot = "8559569688"
+check("adsbygoogle.js" in recipe_dir_html and 'data-ad-slot="' + recipe_grid_slot + '"' in recipe_dir_html,
+      "Recipe directory AdSense card missing")
 recipe_data = ROOT / "_data" / "recipes"
 recipe_paths = sorted((ROOT / "recipes").glob("*/index.html"))
 check(bool(recipe_paths), "No recipe pages found")
@@ -642,8 +644,11 @@ for path in recipe_paths:
     check('data-recipe-key="' + slug + '"' in recipe_html, slug + ": missing recipe key")
     check('/assets/css/recipes.css' in recipe_html and '/assets/js/recipes.js' in recipe_html,
           slug + ": shared recipe assets missing")
-    check('/assets/js/post.js' not in recipe_html and 'adsbygoogle.js' not in recipe_html,
-          slug + ": unexpected photo-post code or ads")
+    check('/assets/js/post.js' not in recipe_html,
+          slug + ": unexpected photo-post code")
+    check("adsbygoogle.js" in recipe_html and 'class="recipe-bottom-ad"' in recipe_html and
+          'data-ad-slot="7038779463"' in recipe_html,
+          slug + ": recipe bottom AdSense unit missing")
     check('href="' + url + '"' in recipe_dir_html, slug + ": missing directory link")
     check('href="/recipes/"' in recipe_html, slug + ": missing return link")
     check(BASE + url in locs, slug + ": missing sitemap entry")
