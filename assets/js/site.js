@@ -20,7 +20,7 @@
     b.addEventListener('click',e=>{e.preventDefault();const sub=li.querySelector('.sub-menu');if(!sub)return;const on=sub.classList.toggle('toggled');b.classList.toggle('toggled',on);b.setAttribute('aria-expanded',on?'true':'false');});
   });
   function markClippedExcerpts(root=document){
-    root.querySelectorAll('.blog .hentry.format-gallery.has-post-thumbnail').forEach(card=>{
+    root.querySelectorAll('.media-card').forEach(card=>{
       const p=card.querySelector('.card-copy .entry-summary p');
       const copy=card.querySelector('.card-copy');
       if(!p||!copy)return;
