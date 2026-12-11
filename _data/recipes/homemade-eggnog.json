@@ -1,0 +1,227 @@
+{
+  "metrics": [
+    {
+      "label": "Yield",
+      "value": "Approx. 850–900 ml"
+    },
+    {
+      "label": "Prep",
+      "value": "15 min"
+    },
+    {
+      "label": "Cook",
+      "value": "15–20 min"
+    },
+    {
+      "label": "Chill",
+      "value": "3–4 h"
+    },
+    {
+      "label": "Cook to",
+      "value": "71.1–74°C"
+    }
+  ],
+  "start_html": "A cooked, yolk-based eggnog made with whole milk and salted butter in place of whipping cream. This is an untested adaptation of a traditional eggnog recipe; the butter emulsion may separate during chilling.",
+  "ingredients": [
+    {
+      "title": "Eggnog",
+      "items": [
+        {
+          "name": "Pasteurised whole milk",
+          "amount": "640 ml"
+        },
+        {
+          "name": "Anchor salted butter",
+          "amount": "80 g"
+        },
+        {
+          "name": "Large egg yolks",
+          "amount": "6"
+        },
+        {
+          "name": "Granulated sugar",
+          "amount": "100 g"
+        },
+        {
+          "name": "Ground nutmeg",
+          "amount": "½ tsp"
+        },
+        {
+          "name": "Vanilla extract",
+          "amount": "¼ tsp"
+        },
+        {
+          "name": "Rum (optional)",
+          "amount": "60 ml"
+        }
+      ],
+      "note_html": "Do not add extra salt. Use only the yolks; reserve the whites for another dish."
+    }
+  ],
+  "ingredient_note_html": "<strong>Equipment:</strong> two bowls, fork or whisk, saucepan, spoon or spatula, immersion blender, food thermometer, larger bowl for an ice bath and a covered storage container. A fine strainer is optional. No egg separator is needed.",
+  "sections": [
+    {
+      "id": "separate",
+      "title": "Separate the eggs",
+      "timing": "About 5 min",
+      "before_html": "",
+      "steps": [
+        {
+          "id": "0",
+          "title": "Crack one cold egg",
+          "body_html": "<p>Wash and dry your hands. Crack one egg into a small clean bowl, keeping the yolk intact.</p>",
+          "timers": []
+        },
+        {
+          "id": "1",
+          "title": "Lift out the yolk",
+          "body_html": "<p>Gently scoop the yolk into your clean hand and let the white drain through your fingers into the bowl. Transfer the yolk to a separate mixing bowl. Repeat for all six eggs, one at a time. Wash your hands and clean surfaces after handling raw eggs.</p>",
+          "timers": []
+        },
+        {
+          "id": "2",
+          "title": "Reserve the whites",
+          "body_html": "<p>Cover and refrigerate the egg whites promptly at 4°C or colder. Use within two days, or freeze for later cooking.</p>",
+          "timers": []
+        }
+      ],
+      "after_html": ""
+    },
+    {
+      "id": "prepare",
+      "title": "Prepare the milk and yolks",
+      "timing": "About 10 min",
+      "before_html": "",
+      "steps": [
+        {
+          "id": "3",
+          "title": "Melt the butter into the milk",
+          "body_html": "<p>Put <strong>640 ml milk and 80 g salted butter</strong> into a saucepan. Warm gently to about <strong>55–60°C</strong> until the butter melts. Remove from the heat and blend with an immersion blender until evenly emulsified, about 1–2 minutes. Keep the blender head submerged.</p>",
+          "timers": []
+        },
+        {
+          "id": "4",
+          "title": "Whisk the yolks and sugar",
+          "body_html": "<p>Add <strong>100 g sugar</strong> to the six yolks. Whisk or beat with a fork for about two minutes until the mixture is paler and smooth.</p>",
+          "timers": [
+            {
+              "minutes": 2,
+              "label": "Whisk yolks and sugar",
+              "button": "Whisk · 2m"
+            }
+          ]
+        },
+        {
+          "id": "5",
+          "title": "Temper the yolks",
+          "body_html": "<p>While whisking continuously, slowly add about 100 ml of the warm milk mixture to the yolks. Add another 100 ml gradually, then whisk the tempered yolks back into the saucepan.</p>",
+          "timers": []
+        }
+      ],
+      "after_html": ""
+    },
+    {
+      "id": "cook",
+      "title": "Cook and flavour",
+      "timing": "15–20 min estimated",
+      "before_html": "",
+      "steps": [
+        {
+          "id": "6",
+          "title": "Cook gently",
+          "body_html": "<p>Add <strong>½ tsp nutmeg</strong>. Heat over medium-low heat, stirring continuously and scraping the bottom. Use a food thermometer to confirm the entire mixture reaches at least <strong>71.1°C (160°F)</strong>. Aim for 71.1–74°C, then remove from the heat. Do not boil; thickness or elapsed time alone cannot confirm safe cooking.</p>",
+          "timers": []
+        },
+        {
+          "id": "7",
+          "title": "Add vanilla and rum",
+          "body_html": "<p>Off the heat, stir in <strong>¼ tsp vanilla extract</strong> and, if desired, <strong>60 ml rum</strong>. Strain through a clean fine-mesh sieve if available. Rum does not replace safe cooking.</p>",
+          "timers": []
+        }
+      ],
+      "after_html": ""
+    },
+    {
+      "id": "chill",
+      "title": "Cool and serve",
+      "timing": "3–4 h refrigerated",
+      "before_html": "",
+      "steps": [
+        {
+          "id": "8",
+          "title": "Cool in an ice-water bath",
+          "body_html": "<p>Place the saucepan in a larger bowl containing ice and cold water. Keep the bath water out of the eggnog. Stir regularly to cool it rapidly, then transfer to a clean covered container and refrigerate promptly at <strong>4°C or colder</strong>.</p>",
+          "timers": [
+            {
+              "minutes": 10,
+              "label": "Check cooling progress",
+              "button": "Cool · 10m"
+            }
+          ]
+        },
+        {
+          "id": "9",
+          "title": "Chill thoroughly",
+          "body_html": "<p>Refrigerate for at least 3–4 hours or overnight. The mixture may thicken as it chills.</p>",
+          "timers": [
+            {
+              "minutes": 240,
+              "label": "Refrigerated chill",
+              "button": "Chill · 4h"
+            }
+          ]
+        },
+        {
+          "id": "10",
+          "title": "Stir and serve",
+          "body_html": "<p>Shake or stir well before serving. If butter particles appear, briefly blend the cold eggnog with a clean immersion blender. Finish with a little nutmeg if desired.</p>",
+          "timers": []
+        }
+      ],
+      "after_html": ""
+    },
+    {
+      "id": "notes",
+      "title": "Storage and troubleshooting",
+      "timing": "",
+      "before_html": "<p><strong>Too thick:</strong> stir in a little cold pasteurised milk. <strong>Too thin:</strong> chill fully before adjusting. <strong>Grainy or separated:</strong> blend and strain if needed. <strong>Too sweet or salty:</strong> dilute with milk to taste.</p><p>Keep covered at 4°C or colder and consume within three days. Do not leave eggnog at room temperature for more than two hours, or one hour above 32°C. Do not use smell or texture alone to judge safety.</p>",
+      "steps": [],
+      "after_html": ""
+    }
+  ],
+  "presets": [
+    {
+      "minutes": 2,
+      "label": "Whisk yolks and sugar",
+      "button": "Whisk · 2m"
+    },
+    {
+      "minutes": 10,
+      "label": "Check ice-bath cooling",
+      "button": "Cool · 10m"
+    },
+    {
+      "minutes": 240,
+      "label": "Refrigerated chill",
+      "button": "Chill · 4h"
+    }
+  ],
+  "references": [
+    {
+      "url": "https://tastesbetterfromscratch.com/homemade-eggnog/",
+      "label": "Tastes Better From Scratch · Traditional cooked eggnog inspiration"
+    },
+    {
+      "url": "https://www.kingarthurbaking.com/blog/2025/11/17/heavy-cream-substitute",
+      "label": "King Arthur Baking · Milk and butter cream substitute"
+    },
+    {
+      "url": "https://www.fda.gov/food/buy-store-serve-safe-food/serving-safe-buffets",
+      "label": "FDA · Safe cooking temperature for eggnog"
+    },
+    {
+      "url": "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+      "label": "FDA · Egg handling and storage"
+    }
+  ]
+}
