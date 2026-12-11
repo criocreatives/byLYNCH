@@ -1,0 +1,20 @@
+<article class="media-card hentry format-gallery has-post-thumbnail{% if include.clipped_excerpt %} has-clipped-excerpt{% endif %}"{% if include.archive and include.post %} data-categories="{{ include.post.categories | join: '||' | escape }}" data-tags="{{ include.post.tags | join: '||' | escape }}"{% endif %}>
+  {% if include.show_rating %}{% include rating_badge.html %}{% endif %}
+  <header class="entry-header">
+    <a class="post-thumbnail" href="{{ include.url | relative_url }}">
+      {% if include.cover_html != blank %}
+        {{ include.cover_html }}
+      {% elsif include.image_src != blank %}
+        <picture class="post-cover-picture">
+          <img class="post-thumbnail-image" src="{{ include.image_src }}" alt="{{ include.image_alt | escape }}" {% if include.priority %}loading="eager" fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
+        </picture>
+      {% endif %}
+    </a>
+  </header>
+  <div class="card-copy">
+    <h2 class="entry-title"><a href="{{ include.url | relative_url }}">{{ include.title }}</a></h2>
+    {% if include.summary != blank %}
+      <div class="entry-summary"><p>{{ include.summary | escape }} <a class="more-link" href="{{ include.url | relative_url }}">{{ include.action_label | default: "Read more" | escape }}</a></p></div>
+    {% endif %}
+  </div>
+</article>
