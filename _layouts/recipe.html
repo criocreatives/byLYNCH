@@ -2,6 +2,7 @@
 layout: default
 ---
 {% assign recipe = site.data.recipes[page.recipe_id] %}
+{% assign recipe_bottom_ad_slot = site.data.manual_ads.after_gallery_slot | default: '' | strip %}
 <main class="recipe-page" id="main-content" data-recipe-key="{{ page.recipe_id | escape }}">
   <nav class="recipe-breadcrumb" aria-label="Breadcrumb"><a href="{{ '/recipes/' | relative_url }}">Recipes</a> <span aria-hidden="true">/</span> <span aria-current="page">{{ page.title | escape }}</span></nav>
   <header class="recipe-header">
@@ -80,4 +81,5 @@ layout: default
     </aside>
   </div>
   <a class="recipe-mobile-timer" href="#recipe-tools" data-enhanced hidden>Timer <span data-mini-clock>00:00</span></a>
+  {% if recipe_bottom_ad_slot != '' %}<div class="recipe-bottom-ad">{% include manual_ad.html position="after-gallery" slot=recipe_bottom_ad_slot %}</div>{% endif %}
 </main>

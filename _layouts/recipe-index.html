@@ -4,6 +4,7 @@ layout: default
 <main class="recipe-directory" id="main-content">
   <h1>{{ page.title | escape }}</h1>
   {% assign recipes = site.data.recipe_cards | sort: "title" %}
+  {% assign recipe_ad_slot = site.data.manual_ads.homepage_card_slot | default: '' | strip %}
   {% if recipes.size > 0 %}
     <div class="media-card-grid">
       {% for item in recipes %}
@@ -23,6 +24,12 @@ layout: default
           priority=forloop.first
           clipped_excerpt=true
         %}
+        {% assign ad_interval = forloop.index | modulo: 6 %}
+        {% if recipe_ad_slot != '' and ad_interval == 0 %}
+          {% include home_grid_ad.html slot=recipe_ad_slot %}
+        {% elsif recipe_ad_slot != '' and forloop.last %}
+          {% include home_grid_ad.html slot=recipe_ad_slot %}
+        {% endif %}
       {% endfor %}
     </div>
   {% else %}

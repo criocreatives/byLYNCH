@@ -11,7 +11,8 @@ maintenance reference; older setup instructions were superseded.
 | --- | --- | --- |
 | Post metadata strip | `9856514493` | `_includes/manual_ad.html` |
 | After the post/gallery | `7038779463` | `_includes/manual_ad.html` |
-| Homepage grid, every six genuine photo cards | `8559569688` | `_includes/home_grid_ad.html`, `assets/js/site.js` |
+| Homepage grid, every six genuine photo cards; recipe list grid, every six recipes and at the end | `8559569688` | `_includes/home_grid_ad.html`, `assets/js/site.js` |
+| Individual recipe page bottom | `7038779463` | `_includes/manual_ad.html` |
 
 All three IDs are set in `_data/manual_ads.yml`. Do not replace them with
 invented values or recreate the units without a separate owner-approved task.

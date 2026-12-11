@@ -99,7 +99,7 @@
     return tile;
   }
   function activateHomeGridAds(){
-    document.querySelectorAll('[data-post-feed] > [data-home-grid-ad]').forEach(tile=>{
+    document.querySelectorAll('[data-post-feed] > [data-home-grid-ad], .media-card-grid > [data-home-grid-ad]').forEach(tile=>{
       const unit=tile.querySelector('ins.adsbygoogle');
       requestSizedAd(unit,tile.getBoundingClientRect().width,'home');
     });
