@@ -16,4 +16,31 @@ permalink: /search.json
     "text": {{ post.content | strip_html | strip_newlines | replace: '&nbsp;', ' ' | jsonify }}
   }{% unless forloop.last %},{% endunless %}
 {% endfor %}
+{% assign recipe_pages = site.pages | where: "layout", "recipe" %}
+{% if site.posts.size > 0 and recipe_pages.size > 0 %},{% endif %}
+{% for recipe_page in recipe_pages %}
+  {% assign recipe_data = site.data.recipes[recipe_page.recipe_id] %}
+  {% capture recipe_text %}
+    {{ recipe_page.title }} {{ recipe_page.description }}
+    {% for group in recipe_data.ingredients %}
+      {{ group.title }} {{ group.note_html | strip_html }}
+      {% for ingredient in group.items %}{{ ingredient.name }} {{ ingredient.amount }} {% endfor %}
+    {% endfor %}
+    {% for section in recipe_data.sections %}
+      {{ section.title }} {{ section.timing }} {{ section.before_html | strip_html }}
+      {% for step in section.steps %}{{ step.title }} {{ step.body_html | strip_html }} {% endfor %}
+    {% endfor %}
+    {{ recipe_data.start_html | strip_html }} {{ recipe_data.ingredient_note_html | strip_html }}
+  {% endcapture %}
+  {
+    "title": {{ recipe_page.title | jsonify }},
+    "slug": {{ recipe_page.recipe_id | jsonify }},
+    "url": {{ recipe_page.url | relative_url | jsonify }},
+    "date": {{ recipe_page.recipe_date | date_to_xmlschema | jsonify }},
+    "categories": ["Recipes"],
+    "tags": {{ recipe_page.seo_keywords | default: empty | jsonify }},
+    "excerpt": {{ recipe_page.description | jsonify }},
+    "text": {{ recipe_text | strip_html | strip_newlines | replace: '&nbsp;', ' ' | jsonify }}
+  }{% unless forloop.last %},{% endunless %}
+{% endfor %}
 ]
