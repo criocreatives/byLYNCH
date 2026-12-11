@@ -76,7 +76,7 @@ gtag('config', 'G-K95ENNDT6F', {
 <meta property="og:site_name" content="byLYNCH">
 <meta property="og:locale" content="en_JM">
 <meta property="og:type" content="{% if page.layout == 'post' or page.layout == 'recipe' %}article{% else %}website{% endif %}">
-<meta property="og:title" content="{% if page.title %}{{ page.seo_title | default: page.title | escape }}{% else %}byLYNCH — Jamaican Photography{% endif %}">
+<meta property="og:title" content="{% if page.layout == 'recipe-index' %}Recipes by LYNCH{% elsif page.title %}{{ page.seo_title | default: page.title | escape }}{% else %}byLYNCH — Jamaican Photography{% endif %}">
 <meta property="og:description" content="{{ seo_description | escape }}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
 <meta property="og:image" content="{{ og_image | escape }}">
@@ -98,7 +98,7 @@ gtag('config', 'G-K95ENNDT6F', {
 <meta property="og:image:alt" content="LYNCH original solid-black brick logo with white lettering">
 {% endif %}
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{% if page.title %}{{ page.seo_title | default: page.title | escape }}{% else %}byLYNCH — Jamaican Photography{% endif %}">
+<meta name="twitter:title" content="{% if page.layout == 'recipe-index' %}Recipes by LYNCH{% elsif page.title %}{{ page.seo_title | default: page.title | escape }}{% else %}byLYNCH — Jamaican Photography{% endif %}">
 <meta name="twitter:description" content="{{ seo_description | escape }}">
 <meta name="twitter:image" content="{{ og_image | escape }}">
 {% if page.layout == 'recipe-index' %}<meta name="twitter:image:alt" content="Recipes by LYNCH logo in red script, with the LYNCH wordmark in its black bar">{% endif %}
