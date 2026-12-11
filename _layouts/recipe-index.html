@@ -4,14 +4,28 @@ layout: default
 <main class="recipe-directory" id="main-content">
   <h1>{{ page.title | escape }}</h1>
   {% assign recipes = site.pages | where: "layout", "recipe" | sort: "title" %}
-  {% if recipes.size > 0 %}<ul class="recipe-list">
-    {% for item in recipes %}
-      {% assign details = site.data.recipes[item.recipe_id] %}
-      <li><article>
-        <h2><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></h2>
-        <p>{{ item.description | escape }}</p>
-        {% if item.recipe_date %}<time class="recipe-meta" datetime="{{ item.recipe_date | date: '%Y-%m-%d' }}">{{ item.recipe_date | date: '%-d %B %Y' }}</time>{% endif %}
-      </article></li>
-    {% endfor %}
-  </ul>{% else %}<p>No recipes yet.</p>{% endif %}
+  {% if recipes.size > 0 %}
+    <div class="site-main recipe-card-grid">
+      {% for item in recipes %}
+        {% assign details = site.data.recipes[item.recipe_id] %}
+        <article class="hentry format-gallery has-post-thumbnail has-clipped-excerpt recipe-card">
+          <header class="entry-header">
+            <a class="post-thumbnail" href="{{ item.url | relative_url }}" aria-label="View recipe: {{ item.title | escape }}">
+              <picture class="post-cover-picture">
+                <img class="post-thumbnail-image" src="{{ details.hero.src }}" alt="{{ details.hero.alt | escape }}" loading="lazy" decoding="async">
+              </picture>
+            </a>
+          </header>
+          <div class="card-copy">
+            <h2 class="entry-title"><a href="{{ item.url | relative_url }}">{{ item.title | capitalize | escape }}</a></h2>
+            <div class="entry-summary">
+              <p>{{ item.description | escape }} <a class="more-link" href="{{ item.url | relative_url }}">View recipe</a></p>
+            </div>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <p>No recipes yet.</p>
+  {% endif %}
 </main>
