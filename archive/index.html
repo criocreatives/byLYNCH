@@ -7,7 +7,7 @@ permalink: /archive/
 <div class="site-content-inner">
   <h1 class="screen-reader-text">byLYNCH Photography Archive</h1>
   <div class="content-area">
-    <main class="site-main">
+    <main class="site-main media-card-grid">
       {% for post in site.posts %}
       {% include post_card.html post=post archive=true priority=false %}
       {% endfor %}
