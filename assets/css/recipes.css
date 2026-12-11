@@ -1,6 +1,6 @@
 /* Dedicated recipe interface. Uses the shared site typography and colour tokens. */
 .recipe-page,.recipe-directory{width:90%;max-width:1180px;margin:0 auto;padding:34px 0 64px}
-.recipe-directory{max-width:900px;min-height:50vh}
+.recipe-directory{max-width:1180px;min-height:50vh}
 .recipe-page [hidden],.recipe-directory [hidden]{display:none!important}
 .recipe-page a,.recipe-directory a{text-decoration:underline;text-underline-offset:3px}
 .recipe-page :focus-visible,.recipe-directory :focus-visible{outline:2px solid var(--accent);outline-offset:4px}
@@ -68,10 +68,6 @@
 .recipe-references li{margin:8px 0;overflow-wrap:anywhere}
 .recipe-page.is-large .recipe-content{font-size:20px}
 .recipe-page.is-large .recipe-ingredient,.recipe-page.is-large .recipe-ingredient strong{font-size:18px}
-.recipe-list{list-style:none;margin:26px 0 0;padding:0;border-top:1px solid var(--line)}
-.recipe-list li{border-bottom:1px solid var(--line);padding:24px 0}
-.recipe-list h2{font-size:25px;line-height:1.25;margin:0 0 10px}
-.recipe-list p{max-width:66ch;margin:0 0 10px}
 @media(max-width:850px){.recipe-columns{display:flex;flex-direction:column;gap:20px}.recipe-tools{position:static;order:-1;width:100%;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:20px}.recipe-content{width:100%}.recipe-mobile-timer:not([hidden]){display:block;position:fixed;bottom:max(15px,env(safe-area-inset-bottom));right:15px;z-index:50;background:var(--ink);color:white;padding:12px 16px;font-size:14px;text-decoration:none;box-shadow:0 2px 8px #0003;font-variant-numeric:tabular-nums}}
 @media(max-width:600px){.recipe-page,.recipe-directory{padding-top:24px;padding-bottom:80px}.recipe-header{grid-template-columns:1fr;gap:20px}.recipe-ingredients,.recipe-tools,.recipe-page .showcase,.recipe-page .recipe-visual{grid-template-columns:1fr}.recipe-step{grid-template-columns:28px minmax(0,1fr);gap:10px}.recipe-step-number{width:28px;height:28px;line-height:28px}.recipe-toolbar nav{gap:10px 14px}.recipe-lead{font-size:17px}}
 @media print{.site-header,.site-footer,.recipe-toolbar,.recipe-tools,.recipe-mobile-timer,.recipe-step-actions,.recipe-return{display:none!important}.recipe-page{width:100%;padding:0}.recipe-columns{display:block}.recipe-step,.recipe-ingredient-group,.recipe-page figure{break-inside:avoid}.recipe-page h2{break-after:avoid}}
