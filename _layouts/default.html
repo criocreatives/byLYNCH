@@ -135,7 +135,7 @@ gtag('config', 'G-K95ENNDT6F', {
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap">
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
-{% if page.new_wave or page.archive or paginator or page.url == '/' %}
+{% if page.new_wave or page.archive or paginator or page.url == '/' or page.layout == 'recipe-index' %}
 <link rel="stylesheet" href="{{ '/assets/css/cards.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
 {% endif %}
 {% if page.url == '/about/' %}
