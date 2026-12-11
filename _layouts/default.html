@@ -73,7 +73,7 @@ gtag('config', 'G-K95ENNDT6F', {
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 <meta property="og:site_name" content="byLYNCH">
 <meta property="og:locale" content="en_JM">
-<meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+<meta property="og:type" content="{% if page.layout == 'post' or page.layout == 'recipe' %}article{% else %}website{% endif %}">
 <meta property="og:title" content="{% if page.title %}{{ page.seo_title | default: page.title | escape }}{% else %}byLYNCH — Jamaican Photography{% endif %}">
 <meta property="og:description" content="{{ seo_description | escape }}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
@@ -125,6 +125,51 @@ gtag('config', 'G-K95ENNDT6F', {
       {% endfor %}
     {% endfor %}
   ]{% endif %}
+}
+</script>
+{% elsif page.layout == 'recipe' %}
+{% assign recipe_data = site.data.recipes[page.recipe_id] %}
+{% assign recipe_card = site.data.recipe_cards | where: 'url', page.url | first %}
+{% assign recipe_yield = recipe_data.metrics | where: 'label', 'Yield' | first %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": {{ page.title | jsonify }},
+  "description": {{ seo_description | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "mainEntityOfPage": {{ page.url | absolute_url | jsonify }},
+  "image": [{{ recipe_card.image_src | absolute_url | jsonify }}],
+  "author": {"@type": "Person", "name": "Romario Lynch", "url": "https://bylynch.com/about/"},
+  "datePublished": {{ page.recipe_date | date_to_xmlschema | jsonify }},
+  "recipeCategory": {{ page.recipe_category | jsonify }},
+  "keywords": {{ page.seo_keywords | join: ', ' | jsonify }}{% if recipe_yield %},
+  "recipeYield": {{ recipe_yield.value | jsonify }}{% endif %},
+  "recipeIngredient": [
+    {% assign first_ingredient = true %}
+    {% for group in recipe_data.ingredients %}
+      {% for ingredient in group.items %}
+        {% unless first_ingredient %},{% endunless %}
+        {{ ingredient.amount | append: ' ' | append: ingredient.name | jsonify }}
+        {% assign first_ingredient = false %}
+      {% endfor %}
+    {% endfor %}
+  ],
+  "recipeInstructions": [
+    {% assign first_instruction = true %}
+    {% for section in recipe_data.sections %}
+      {% for step in section.steps %}
+        {% unless first_instruction %},{% endunless %}
+        {
+          "@type": "HowToStep",
+          "name": {{ step.title | jsonify }},
+          "text": {{ step.body_html | strip_html | strip_newlines | jsonify }}
+        }
+        {% assign first_instruction = false %}
+      {% endfor %}
+    {% endfor %}
+  ],
+  "inLanguage": "en-JM"
 }
 </script>
 {% elsif page.url == '/' %}
