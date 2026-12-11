@@ -1,7 +1,8 @@
 ---
 layout: default
 ---
-<main class="recipe-directory blog" id="main-content">
+<main class="blog" id="main-content">
+  <div class="recipe-directory">
   <h1>{{ page.title | escape }}</h1>
   {% assign recipes = site.pages | where: "layout", "recipe" | sort: "title" %}
   {% if recipes.size > 0 %}
@@ -28,4 +29,5 @@ layout: default
   {% else %}
     <p>No recipes yet.</p>
   {% endif %}
+  </div>
 </main>
