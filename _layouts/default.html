@@ -58,7 +58,12 @@ gtag('config', 'G-K95ENNDT6F', {
 {% endif %}
 {% assign seo_description = seo_description_text | truncate: 160 %}
 {% assign og_image = '/assets/brand/lynch-social-preview.png' | absolute_url %}
-{% if page.layout == 'post' %}
+{% if page.layout == 'recipe' %}
+  {% assign recipe_card_for_share = site.data.recipe_cards | where: 'url', page.url | first %}
+  {% if recipe_card_for_share and recipe_card_for_share.image_src %}
+    {% assign og_image = recipe_card_for_share.image_src | absolute_url %}
+  {% endif %}
+{% elsif page.layout == 'post' %}
   {% assign featured_for_share = site.data.featured[page.slug] %}
   {% if featured_for_share %}
     {% assign og_image = '/assets/uploads/' | append: featured_for_share | absolute_url %}
@@ -73,13 +78,17 @@ gtag('config', 'G-K95ENNDT6F', {
 <meta property="og:description" content="{{ seo_description | escape }}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
 <meta property="og:image" content="{{ og_image | escape }}">
-{% unless page.layout == 'post' %}
+{% if page.layout == 'recipe' and recipe_card_for_share %}
+<meta property="og:image:secure_url" content="{{ og_image | escape }}">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:alt" content="{{ recipe_card_for_share.image_alt | escape }}">
+{% elsif page.layout != 'post' %}
 <meta property="og:image:secure_url" content="{{ og_image | escape }}">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="LYNCH original solid-black brick logo with white lettering">
-{% endunless %}
+{% endif %}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{% if page.title %}{{ page.seo_title | default: page.title | escape }}{% else %}byLYNCH — Jamaican Photography{% endif %}">
 <meta name="twitter:description" content="{{ seo_description | escape }}">
