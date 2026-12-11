@@ -10,10 +10,10 @@
     panel.innerHTML=
       '<div class="site-search-inner">'+
         '<div class="site-search-form">'+
-          '<input class="site-search-input" type="search" placeholder="Search by LYNCH…" aria-label="Search posts">'+
+          '<input class="site-search-input" type="search" placeholder="Search by LYNCH…" aria-label="Search the site">'+
           '<button class="site-search-close" type="button" aria-label="Close search">×</button>'+
         '</div>'+
-        '<div class="site-search-results"><div class="site-search-empty">Type to search all posts.</div></div>'+
+        '<div class="site-search-results"><div class="site-search-empty">Type to search the site.</div></div>'+
       '</div>';
     header.appendChild(panel);
 
@@ -47,7 +47,7 @@
           const hay=[d.title,d.excerpt,d.text,(d.categories||[]).join(' '),(d.tags||[]).join(' ')].join(' ').toLowerCase();
           return terms.every(t=>hay.includes(t));
         }).slice(0,10);
-        if(!matches.length){results.innerHTML='<div class="site-search-empty">No matching posts.</div>';return;}
+        if(!matches.length){results.innerHTML='<div class="site-search-empty">No matching pages or recipes.</div>';return;}
         results.innerHTML=matches.map(d=>{
           const date=d.date?new Date(d.date).toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric'}):'';
           return '<a class="site-search-result" href="'+escHtml(d.url)+'">'+
