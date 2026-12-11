@@ -1,4 +1,4 @@
-<article class="hentry format-gallery has-post-thumbnail media-card{% if include.clipped_excerpt %} has-clipped-excerpt{% endif %}"{% if include.archive and include.post %} data-categories="{{ include.post.categories | join: '||' | escape }}" data-tags="{{ include.post.tags | join: '||' | escape }}"{% endif %}>
+<article class="hentry format-gallery has-post-thumbnail{% if include.clipped_excerpt %} has-clipped-excerpt{% endif %}" data-component="media-card"{% if include.archive and include.post %} data-categories="{{ include.post.categories | join: '||' | escape }}" data-tags="{{ include.post.tags | join: '||' | escape }}"{% endif %}>
   {% if include.show_rating %}{% include rating_badge.html %}{% endif %}
   <header class="entry-header">
     <a class="post-thumbnail" href="{{ include.url | relative_url }}">
