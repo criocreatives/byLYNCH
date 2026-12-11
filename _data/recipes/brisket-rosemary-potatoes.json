@@ -139,7 +139,7 @@
       "id": "brisket",
       "title": "Sear, then braise",
       "timing": "150°C · approximately 2½–3½ hours",
-      "before_html": "<p class=\"sectionintro\">Your ridged pan builds colour; the covered 8×8 glass dish tenderises the beef. The target is fork-tender meat that still holds together for slicing.</p>\n      <div class=\"showcase\"><img class=\"photo\" src=\"https://images.pexels.com/photos/4765653/pexels-photo-4765653.jpeg?auto=compress&amp;dpr=1&amp;h=750&amp;w=1260\" alt=\"Raw beef ribs with herbs and spices on a wooden chopping board\" loading=\"lazy\" decoding=\"async\">\n        <img class=\"photo\" src=\"https://images.pexels.com/photos/37548414/pexels-photo-37548414/free-photo-of-delicious-cooked-steak-with-onions-in-pot.jpeg?auto=compress&amp;dpr=1&amp;h=750&amp;w=1260\" alt=\"Cooked beef surrounded by sliced onions in a cooking pot\" loading=\"lazy\" decoding=\"async\">\n      </div><p class=\"minor\">Reference photos only. In your 8×8 dish, place the sliced onions underneath the seasoned beef before braising.</p>",
+      "before_html": "<p class=\"sectionintro\">Your ridged pan builds colour; the covered 8×8 glass dish tenderises the beef. The target is fork-tender meat that still holds together for slicing.</p>\n      <p class=\"minor\">Reference photos only. In your 8×8 dish, place the sliced onions underneath the seasoned beef before braising.</p>",
       "steps": [
         {
           "id": "0",
@@ -220,7 +220,7 @@
       "id": "potatoes",
       "title": "Crispy rosemary potatoes",
       "timing": "Boil 8–10 min · roast 220°C for 25–35 min",
-      "before_html": "<p class=\"sectionintro\">Start the prep when the beef is nearly fork-tender. You only need the oven for the potatoes once the beef comes out.</p>\n      <div class=\"recipe-visual\"><figure><img class=\"photo\" src=\"https://images.pexels.com/photos/32489640/pexels-photo-32489640/free-photo-of-close-up-of-freshly-boiled-potatoes.jpeg?auto=compress&amp;dpr=1&amp;h=750&amp;w=1260\" alt=\"Close-up of boiled yellow potatoes before roughening the surfaces\" loading=\"lazy\" decoding=\"async\"><figcaption>After parboiling, shake gently to roughen the surfaces.</figcaption></figure>\n      <figure><img class=\"photo\" src=\"https://images.pexels.com/photos/38950968/pexels-photo-38950968/free-photo-of-roasted-potato-wedges-with-herbs-on-baking-tray.jpeg?auto=compress&amp;dpr=1&amp;h=750&amp;w=1260\" alt=\"Golden roasted potato wedges with herbs spread across a metal baking tray\" loading=\"lazy\" decoding=\"async\"><figcaption>Roast on a metal tray, not in the glass braising dish.</figcaption></figure></div>",
+      "before_html": "<p class=\"sectionintro\">Start the prep when the beef is nearly fork-tender. You only need the oven for the potatoes once the beef comes out.</p>\n      <p class=\"minor\">After parboiling, shake gently to roughen the surfaces.</p>\n      <p class=\"minor\">Roast on a metal tray, not in the glass braising dish.</p>",
       "steps": [
         {
           "id": "9",
