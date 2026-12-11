@@ -58,7 +58,9 @@ gtag('config', 'G-K95ENNDT6F', {
 {% endif %}
 {% assign seo_description = seo_description_text | truncate: 160 %}
 {% assign og_image = '/assets/brand/lynch-social-preview.png' | absolute_url %}
-{% if page.layout == 'recipe' %}
+{% if page.layout == 'recipe-index' %}
+  {% assign og_image = '/assets/uploads/recipes/recipes-by-lynch-share.png' | absolute_url %}
+{% elsif page.layout == 'recipe' %}
   {% assign recipe_card_for_share = site.data.recipe_cards | where: 'url', page.url | first %}
   {% if recipe_card_for_share and recipe_card_for_share.image_src %}
     {% assign og_image = recipe_card_for_share.image_src | absolute_url %}
@@ -78,7 +80,13 @@ gtag('config', 'G-K95ENNDT6F', {
 <meta property="og:description" content="{{ seo_description | escape }}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
 <meta property="og:image" content="{{ og_image | escape }}">
-{% if page.layout == 'recipe' and recipe_card_for_share %}
+{% if page.layout == 'recipe-index' %}
+<meta property="og:image:secure_url" content="{{ og_image | escape }}">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Recipes by LYNCH logo in red script, with the LYNCH wordmark in its black bar">
+{% elsif page.layout == 'recipe' and recipe_card_for_share %}
 <meta property="og:image:secure_url" content="{{ og_image | escape }}">
 <meta property="og:image:type" content="image/webp">
 <meta property="og:image:alt" content="{{ recipe_card_for_share.image_alt | escape }}">
@@ -93,6 +101,7 @@ gtag('config', 'G-K95ENNDT6F', {
 <meta name="twitter:title" content="{% if page.title %}{{ page.seo_title | default: page.title | escape }}{% else %}byLYNCH — Jamaican Photography{% endif %}">
 <meta name="twitter:description" content="{{ seo_description | escape }}">
 <meta name="twitter:image" content="{{ og_image | escape }}">
+{% if page.layout == 'recipe-index' %}<meta name="twitter:image:alt" content="Recipes by LYNCH logo in red script, with the LYNCH wordmark in its black bar">{% endif %}
 {% if page.layout == 'post' %}
 <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
 <meta property="article:modified_time" content="{{ page.modified | default: page.date | date_to_xmlschema }}">
