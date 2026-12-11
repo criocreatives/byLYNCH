@@ -69,13 +69,13 @@
         {
           "id": "0",
           "title": "Crack one cold egg",
-          "body_html": "<p>Wash and dry your hands. Crack one egg into a small clean bowl, keeping the yolk intact.</p>",
+          "body_html": "<p>Wash and dry hands. Crack one egg into a small clean bowl, keeping the yolk intact.</p>",
           "timers": []
         },
         {
           "id": "1",
           "title": "Lift out the yolk",
-          "body_html": "<p>Gently scoop the yolk into your clean hand and let the white drain through your fingers into the bowl. Transfer the yolk to a separate mixing bowl. Repeat for all six eggs, one at a time. Wash your hands and clean surfaces after handling raw eggs.</p>",
+          "body_html": "<p>Gently scoop each yolk into a clean hand and let the white drain through the fingers into the bowl. Transfer the yolk to a separate mixing bowl. Repeat for all six eggs, one at a time. Wash hands and clean surfaces after handling raw eggs.</p>",
           "timers": []
         },
         {
@@ -227,6 +227,6 @@
   "hero": {
     "src": "/assets/uploads/recipes/homemade-eggnog.webp",
     "alt": "Homemade eggnog in a glass clasp-lid jar held against an orange background",
-    "caption": "My homemade eggnog."
+    "caption": "Homemade eggnog in a clasp-lid jar."
   }
 }

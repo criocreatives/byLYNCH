@@ -20,7 +20,7 @@
   "hero": {
     "src": "/assets/uploads/recipes/braised-brisket-rosemary-potatoes.webp",
     "alt": "Braised brisket, roasted potatoes and green beans with white sauce on a plate",
-    "caption": "My plated brisket and rosemary potatoes."
+    "caption": "Braised brisket with rosemary potatoes, green beans and white sauce."
   },
   "start_html": "<strong>Start here.</strong> Cook the steak directly from the fridge. Pat it dry; no room-temperature wait. Get the brisket into the oven first. Prep the potatoes when the beef is nearly tender. All temperatures below are in Celsius.",
   "ingredients": [
@@ -130,21 +130,21 @@
     {
       "title": "Serve cold",
       "items": [],
-      "note_html": "Your premade gyro white sauce: mayonnaise, Greek yogurt, dried dill, white vinegar and brown sugar. Plan on 2–3 tbsp per serving, chilled."
+      "note_html": "Prepared gyro-style white sauce: mayonnaise, Greek yogurt, dried dill, white vinegar and brown sugar. Plan on 2–3 tbsp per serving, chilled."
     }
   ],
-  "ingredient_note_html": "<strong>Salt check:</strong> Worcestershire and celery salt add sodium. If your “savory seasoning” is a salted blend, omit it. If the bacon drippings are salty, use a little less sea salt.",
+  "ingredient_note_html": "<strong>Salt check:</strong> Worcestershire and celery salt add sodium. If the savory seasoning blend is salted, omit it. If the bacon drippings are salty, use a little less sea salt.",
   "sections": [
     {
       "id": "brisket",
       "title": "Sear, then braise",
       "timing": "150°C · approximately 2½–3½ hours",
-      "before_html": "<p class=\"sectionintro\">Your ridged pan builds colour; the covered 8×8 glass dish tenderises the beef. The target is fork-tender meat that still holds together for slicing.</p>",
+      "before_html": "<p class=\"sectionintro\">A ridged pan builds colour; the covered 8×8 glass dish tenderises the beef. The target is fork-tender meat that still holds together for slicing.</p>",
       "steps": [
         {
           "id": "0",
           "title": "Preheat and prepare the equipment",
-          "body_html": "<p>Preheat the oven to <strong>150°C</strong>. Get your ridged grill pan, oven-safe 8×8 glass dish, foil and dry oven mitts ready. The glass dish should be dry and at room temperature; do not preheat it empty.</p>",
+          "body_html": "<p>Preheat the oven to <strong>150°C</strong>. Prepare a ridged grill pan, an oven-safe 8×8 glass dish, foil and dry oven mitts. The glass dish should be dry and at room temperature; do not preheat it empty.</p>",
           "timers": []
         },
         {
@@ -174,7 +174,7 @@
         {
           "id": "4",
           "title": "Add the aromatic dry rub",
-          "body_html": "<p>Mix <strong>1 tsp smoked paprika, ½ tsp ground coriander, ¼ tsp dried rosemary and ¼ tsp dried savory</strong>. Crush the dried rosemary between your fingers. Coat the <em>seared</em> meat on both sides; doing this after searing reduces the risk of scorching the dried herbs.</p>",
+          "body_html": "<p>Mix <strong>1 tsp smoked paprika, ½ tsp ground coriander, ¼ tsp dried rosemary and ¼ tsp dried savory</strong>. Crush the dried rosemary between the fingers. Coat the <em>seared</em> meat on both sides; doing this after searing reduces the risk of scorching the dried herbs.</p>",
           "timers": []
         },
         {
@@ -186,7 +186,7 @@
         {
           "id": "6",
           "title": "Assemble and seal",
-          "body_html": "<p>Place the seared steak on the onions, <strong>fattier side up</strong>. If needed, top up with room-temperature water so the liquid reaches approximately <strong>¼–⅓ up the meat</strong> (you may need about 1–1½ cups total). Seal the dish tightly with foil, keeping foil away from the food when practical.</p>",
+          "body_html": "<p>Place the seared steak on the onions, <strong>fattier side up</strong>. If needed, top up with room-temperature water so the liquid reaches approximately <strong>¼–⅓ up the meat</strong> (about 1–1½ cups total, as needed). Seal the dish tightly with foil, keeping foil away from the food when practical.</p>",
           "timers": []
         },
         {
@@ -204,7 +204,7 @@
         {
           "id": "8",
           "title": "Check for sliceable tenderness",
-          "body_html": "<p>At the 2-hour mark, lift the foil carefully, away from your face. Push a fork into a thick meaty section away from bone. <strong>If rubbery or resistant, reseal and continue</strong>, checking every 20–30 minutes. You want the fork to enter easily while the meat still holds together. The centre may reach about <strong>91–96°C</strong> by the time the collagen softens, but feel matters more than a specific temperature.</p>",
+          "body_html": "<p>At the 2-hour mark, lift the foil carefully, away from the face. Push a fork into a thick meaty section away from bone. <strong>If rubbery or resistant, reseal and continue</strong>, checking every 20–30 minutes. The fork should enter easily while the meat still holds together. The centre may reach about <strong>91–96°C</strong> by the time the collagen softens, but feel matters more than a specific temperature.</p>",
           "timers": [
             {
               "minutes": 25,
@@ -220,7 +220,7 @@
       "id": "potatoes",
       "title": "Crispy rosemary potatoes",
       "timing": "Boil 8–10 min · roast 220°C for 25–35 min",
-      "before_html": "<p class=\"sectionintro\">Start the prep when the beef is nearly fork-tender. You only need the oven for the potatoes once the beef comes out.</p>",
+      "before_html": "<p class=\"sectionintro\">Start the prep when the beef is nearly fork-tender. Use the oven for the potatoes after the beef comes out.</p>",
       "steps": [
         {
           "id": "9",
@@ -293,13 +293,13 @@
         {
           "id": "16",
           "title": "Slice against the grain",
-          "body_html": "<p>Rest the beef for at least <strong>15–20 minutes</strong>. Separate bone sections if needed; your cut contains several small bones and muscle groups. Slice each meaty section across its fibres into pieces about <strong>6 mm</strong> thick. Spoon the hot onion gravy over the beef.</p>",
+          "body_html": "<p>Rest the beef for at least <strong>15–20 minutes</strong>. Separate bone sections if needed; this cut contains several small bones and muscle groups. Slice each meaty section across its fibres into pieces about <strong>6 mm</strong> thick. Spoon the hot onion gravy over the beef.</p>",
           "timers": []
         },
         {
           "id": "17",
           "title": "Plate with potatoes and cold white sauce",
-          "body_html": "<p>Put the golden potatoes alongside the brisket, keeping most gravy off them to preserve crispness. Serve your <strong>cold gyro white sauce</strong> in a small dipping bowl, about <strong>2–3 tbsp per serving</strong>. It works especially well with the potatoes.</p>",
+          "body_html": "<p>Put the golden potatoes alongside the brisket, keeping most gravy off them to preserve crispness. Serve <strong>cold gyro-style white sauce</strong> in a small dipping bowl, about <strong>2–3 tbsp per serving</strong>. It works especially well with the potatoes.</p>",
           "timers": []
         }
       ],
@@ -309,7 +309,7 @@
       "id": "leftovers",
       "title": "Store and reheat",
       "timing": "",
-      "before_html": "<p>To save half the brisket, transfer the second portion into a shallow container with some gravy. Keep the potatoes separately so they remain crisp. Refrigerate promptly, within <strong>2 hours</strong> of cooking (within <strong>1 hour</strong> if the room is above <strong>32°C</strong>).</p><p>Store at <strong>4°C or colder</strong>. Eat refrigerated leftovers within <strong>3–4 days</strong>, or freeze. For microwaving: slice the beef, add gravy, cover with a vented microwave-safe lid, rotate or stir during heating, and reheat throughout to <strong>74°C</strong>. Recrisp potatoes in the oven or pan if you prefer.</p>",
+      "before_html": "<p>To save half the brisket, transfer the second portion into a shallow container with some gravy. Keep the potatoes separately so they remain crisp. Refrigerate promptly, within <strong>2 hours</strong> of cooking (within <strong>1 hour</strong> if the room is above <strong>32°C</strong>).</p><p>Store at <strong>4°C or colder</strong>. Eat refrigerated leftovers within <strong>3–4 days</strong>, or freeze. For microwaving: slice the beef, add gravy, cover with a vented microwave-safe lid, rotate or stir during heating, and reheat throughout to <strong>74°C</strong>. Recrisp potatoes in the oven or pan if desired.</p>",
       "steps": [],
       "after_html": ""
     },

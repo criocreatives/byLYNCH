@@ -28,9 +28,9 @@
   "hero": {
     "src": "/assets/uploads/recipes/whole-milk-kefir-yogurt.webp",
     "alt": "Homemade kefir yogurt in a clear tub on a kitchen scale showing 623 grams",
-    "caption": "My homemade batch · 623 g on the scale."
+    "caption": "Homemade strained kefir yogurt · 623 g on the scale."
   },
-  "start_html": "<strong>My method.</strong> Heat the milk, cool it quickly in an ice bath, add a little finished milk kefir, then ferment, chill and strain. I use fresh kefir or freeze the leftovers in tablespoon-sized cubes before they spoil. This is my personal method; its 8–10-hour fermentation window is not a validated food-safety schedule.",
+  "start_html": "<strong>Method.</strong> Heat pasteurized whole milk, cool it in an ice bath, then stir in finished milk kefir. Ferment, chill and strain. Use fresh kefir or freeze extra in tablespoon-sized cubes while it is fresh. The 8–10-hour fermentation window is not a validated food-safety schedule.",
   "ingredients": [
     {
       "title": "Milk and starter",
@@ -54,7 +54,7 @@
           "amount": "Optional"
         }
       ],
-      "note_html": "Skip it if you do not have it. Lactase may reduce lactose, but neither lactase nor fermentation guarantees a completely lactose-free result without testing."
+      "note_html": "Lactase is optional; omit it if unavailable. Lactase may reduce lactose, but neither lactase nor fermentation guarantees a completely lactose-free result without testing."
     }
   ],
   "ingredient_note_html": "<strong>Equipment:</strong> saucepan, thermometer, larger pot or bowl for an ice bath, clean fine-mesh strainer, covered food-grade plastic tub or glass container, collection bowl, coffee filter or clean cheesecloth, refrigerator, and a calibrated food pH meter suitable for dairy. Clean and sanitize all food-contact equipment.",
@@ -67,7 +67,7 @@
       "steps": [
         {
           "id": "0",
-          "title": "Prepare your equipment",
+          "title": "Prepare the equipment",
           "body_html": "<p>Clean and sanitize the saucepan, thermometer, fine strainer and covered food-grade tub. Use <strong>1 litre of pasteurized whole milk</strong>. Fill a larger pot with cold water and ice for cooling.</p>",
           "timers": []
         },
@@ -101,7 +101,7 @@
       "id": "culture",
       "title": "Add kefir and transfer",
       "timing": "35°C to start; around 30°C if the cubes cool it",
-      "before_html": "<p class=\"sectionintro\">Add finished kefir, not kefir grains. The optional lactase is independent of whether you use fresh or frozen starter.</p>",
+      "before_html": "<p class=\"sectionintro\">Add finished kefir, not kefir grains. Lactase is optional with either fresh or frozen starter.</p>",
       "steps": [
         {
           "id": "3",
@@ -112,7 +112,7 @@
         {
           "id": "4",
           "title": "Add lactase if using it",
-          "body_html": "<p>Stir in a food-suitable lactase powder only if you have it and according to the manufacturer's dose and temperature directions. <strong>Skip this step if you have none.</strong> Even when added, the finished yogurt is not confirmed lactose-free.</p>",
+          "body_html": "<p>If using food-suitable lactase powder, follow the manufacturer's dose and temperature directions. Otherwise, omit it. Even when added, the finished yogurt is not confirmed lactose-free.</p>",
           "timers": []
         },
         {
@@ -139,7 +139,7 @@
         {
           "id": "7",
           "title": "Ferment and verify acidity",
-          "body_html": "<p>Leave the covered container at the ambient temperature used for your method for about <strong>8–10 hours</strong>, protected from contamination. Before treating it as finished, verify <strong>pH 4.6 or below</strong> with a calibrated dairy-appropriate pH meter. This combination of starter quantity, temperature and time is a <strong>personal, unvalidated method</strong>. Thickening, smell and elapsed time do not prove safety. If safe acidification cannot be established, do not serve the batch.</p>",
+          "body_html": "<p>Leave the covered container at a consistent ambient temperature for about <strong>8–10 hours</strong>, protected from contamination. Before treating it as finished, verify <strong>pH 4.6 or below</strong> with a calibrated dairy-appropriate pH meter. This 8–10-hour procedure has not been validated as a food-safety schedule. Thickening, smell and elapsed time do not prove safety. If safe acidification cannot be established, do not serve the batch.</p>",
           "timers": [
             {
               "minutes": 480,
@@ -170,9 +170,9 @@
     },
     {
       "id": "strain",
-      "title": "Strain for your preferred thickness",
+      "title": "Strain to the desired thickness",
       "timing": "4 h refrigerated · longer for thicker yogurt",
-      "before_html": "<p class=\"sectionintro\">I use a coffee filter in a strainer. Cheesecloth is another option. Keep the whole setup inside the fridge while it drains.</p>",
+      "before_html": "<p class=\"sectionintro\">Line the strainer with a coffee filter or clean cheesecloth. Keep the setup in the refrigerator while it drains.</p>",
       "steps": [
         {
           "id": "9",
@@ -205,7 +205,7 @@
       "id": "notes",
       "title": "Notes and safety",
       "timing": "Read before preparing",
-      "before_html": "<div class=\"callout\"><h3>Acidity and food safety</h3><p>Heating milk to 85°C helps the texture, but does not guarantee safe later fermentation. With a small amount of fresh or frozen finished kefir, acidification can vary. A calibrated pH reading of <strong>4.6 or lower</strong> is an important safety checkpoint, and the fermentation temperature/time combination should be validated. This personal 8–10-hour procedure is not established as a safe standard recipe. Do not consume the batch if adequate, timely acidification cannot be confirmed.</p></div><p><strong>Lactose:</strong> If you skip lactase, the yogurt still contains lactose. Even if you use lactase, the remaining lactose content is unknown without measurement, so this preparation is not advertised as lactose-free.</p><p><strong>Straining:</strong> Always do the four-hour (or longer) strain inside the refrigerator rather than leaving the yogurt on the counter.</p>",
+      "before_html": "<div class=\"callout\"><h3>Acidity and food safety</h3><p>Heating milk to 85°C helps the texture, but does not guarantee safe later fermentation. With a small amount of fresh or frozen finished kefir, acidification can vary. A calibrated pH reading of <strong>4.6 or lower</strong> is an important safety checkpoint, and the fermentation temperature/time combination should be validated. The 8–10-hour procedure below is not an established safe standard recipe. Do not consume the batch if adequate, timely acidification cannot be confirmed.</p></div><p><strong>Lactose:</strong> If you skip lactase, the yogurt still contains lactose. Even if you use lactase, the remaining lactose content is unknown without measurement, so this preparation is not advertised as lactose-free.</p><p><strong>Straining:</strong> Always do the four-hour (or longer) strain inside the refrigerator rather than leaving the yogurt on the counter.</p>",
       "steps": [],
       "after_html": ""
     },
