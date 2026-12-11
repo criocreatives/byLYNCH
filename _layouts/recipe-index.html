@@ -8,14 +8,16 @@ layout: default
     <div class="media-card-grid">
       {% for item in recipes %}
         {% assign card_title = item.title | capitalize | escape %}
-        {% assign card_image_src = item["image_src"] %}
-        {% assign card_image_alt = item["image_alt"] %}
         {% assign card_summary = item.summary %}
+        {% capture card_cover %}
+        <picture class="post-cover-picture">
+          <img class="post-thumbnail-image" src="{{ item["image_src"] | escape }}" alt="{{ item["image_alt"] | escape }}" {% if forloop.first %}loading="eager" fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
+        </picture>
+        {% endcapture %}
         {% include media_card.html
           url=item.url
           title=card_title
-          image_src=card_image_src
-          image_alt=card_image_alt
+          cover_html=card_cover
           summary=card_summary
           action_label="View recipe"
           priority=forloop.first
