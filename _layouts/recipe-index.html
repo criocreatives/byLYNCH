@@ -8,7 +8,7 @@ layout: default
   {% if recipes.size > 0 %}
     <div class="media-card-grid">
       {% for item in recipes %}
-        {% assign card_title = item.title | capitalize | escape %}
+        {% assign card_title = item.title | escape %}
         {% assign card_summary = item.summary %}
         {% capture card_cover %}
         <picture class="post-cover-picture">
