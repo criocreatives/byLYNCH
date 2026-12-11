@@ -7,17 +7,11 @@ layout: default
   {% if recipes.size > 0 %}
     <div class="media-card-grid">
       {% for item in recipes %}
-        {% assign recipe_path_parts = item.url | split: "/" %}
-        {% assign recipe_key = item.recipe_id | default: recipe_path_parts[2] %}
-        {% assign details = site.data.recipes[recipe_key] %}
-        {% assign card_title = item.title | capitalize | escape %}
-        {% assign card_image_src = details.hero.src %}
-        {% assign card_image_alt = details.hero.alt %}
         {% include media_card.html
           url=item.url
           title=card_title
-          image_src=card_image_src
-          image_alt=card_image_alt
+          image_src=item.card_image_src
+          image_alt=item.card_image_alt
           summary=item.description
           action_label="View recipe"
           priority=forloop.first
