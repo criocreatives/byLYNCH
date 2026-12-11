@@ -1,33 +1,27 @@
 ---
 layout: default
 ---
-<main class="blog" id="main-content">
-  <div class="recipe-directory">
+<main class="recipe-directory" id="main-content">
   <h1>{{ page.title | escape }}</h1>
   {% assign recipes = site.pages | where: "layout", "recipe" | sort: "title" %}
   {% if recipes.size > 0 %}
-    <div class="site-main recipe-card-grid">
+    <div class="media-card-grid">
       {% for item in recipes %}
         {% assign details = site.data.recipes[item.recipe_id] %}
-        <article class="hentry format-gallery has-post-thumbnail has-clipped-excerpt recipe-card">
-          <header class="entry-header">
-            <a class="post-thumbnail" href="{{ item.url | relative_url }}" aria-label="View recipe: {{ item.title | escape }}">
-              <picture class="post-cover-picture">
-                <img class="post-thumbnail-image" src="{{ details.hero.src }}" alt="{{ details.hero.alt | escape }}" loading="lazy" decoding="async">
-              </picture>
-            </a>
-          </header>
-          <div class="card-copy">
-            <h2 class="entry-title"><a href="{{ item.url | relative_url }}">{{ item.title | capitalize | escape }}</a></h2>
-            <div class="entry-summary">
-              <p>{{ item.description | escape }} <a class="more-link" href="{{ item.url | relative_url }}">View recipe</a></p>
-            </div>
-          </div>
-        </article>
+        {% assign card_title = item.title | capitalize | escape %}
+        {% include media_card.html
+          url=item.url
+          title=card_title
+          image_src=details.hero.src
+          image_alt=details.hero.alt
+          summary=item.description
+          action_label="View recipe"
+          priority=forloop.first
+          clipped_excerpt=true
+        %}
       {% endfor %}
     </div>
   {% else %}
     <p>No recipes yet.</p>
   {% endif %}
-  </div>
 </main>
