@@ -26,9 +26,9 @@
     }
   ],
   "hero": {
-    "src": "https://images.pexels.com/photos/10809259/pexels-photo-10809259.jpeg?auto=compress&amp;w=1080",
-    "alt": "Plain thick yogurt in a rustic ceramic bowl",
-    "caption": "Serving inspiration · Pexels stock photograph, not this batch"
+    "src": "/assets/uploads/recipes/whole-milk-kefir-yogurt.webp",
+    "alt": "Homemade kefir yogurt in a clear tub on a kitchen scale showing 623 grams",
+    "caption": "My homemade batch · 623 g on the scale."
   },
   "start_html": "<strong>My method.</strong> Heat the milk, cool it quickly in an ice bath, add a little finished milk kefir, then ferment, chill and strain. I use fresh kefir or freeze the leftovers in tablespoon-sized cubes before they spoil. This is my personal method; its 8–10-hour fermentation window is not a validated food-safety schedule.",
   "ingredients": [
@@ -256,10 +256,6 @@
     {
       "url": "https://www.bccdc.ca/resource-gallery/Documents/Educational%20Materials/EH/FPS/Food/Fermented/Fermented_Foods_Guidance-3.12_Kefir.pdf",
       "label": "BC Centre for Disease Control · Milk kefir process guidance"
-    },
-    {
-      "url": "https://www.pexels.com/photo/white-ceramic-bowl-filled-with-yogurt-10809259/",
-      "label": "Photo credit · elif tekkaya (Pexels); illustrative stock photo"
     }
   ]
 }

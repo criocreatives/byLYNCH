@@ -18,9 +18,9 @@
     }
   ],
   "hero": {
-    "src": "https://images.pexels.com/photos/6781714/pexels-photo-6781714.jpeg?auto=compress&amp;dpr=1&amp;h=750&amp;w=1260",
-    "alt": "Illustrative plated roasted meat and golden potatoes garnished with rosemary",
-    "caption": "Serving inspiration · Stock photograph, not the original meal"
+    "src": "/assets/uploads/recipes/braised-brisket-rosemary-potatoes.webp",
+    "alt": "Braised brisket, roasted potatoes and green beans with white sauce on a plate",
+    "caption": "My plated brisket and rosemary potatoes."
   },
   "start_html": "<strong>Start here.</strong> Cook the steak directly from the fridge. Pat it dry; no room-temperature wait. Get the brisket into the oven first. Prep the potatoes when the beef is nearly tender. All temperatures below are in Celsius.",
   "ingredients": [
@@ -356,10 +356,6 @@
     {
       "url": "https://ask.fsis.usda.gov/article/How-do-I-reheat-leftovers-safely",
       "label": "USDA reheating temperatures"
-    },
-    {
-      "url": "https://www.pexels.com/photo/close-up-shot-of-a-delicious-meal-on-a-plate-6781714/",
-      "label": "Photo credit · Hero · Arturo EG (Pexels)"
     },
     {
       "url": "https://www.pexels.com/photo/fresh-meat-on-wooden-chopping-board-4765653/",

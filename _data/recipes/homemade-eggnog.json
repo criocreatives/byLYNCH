@@ -225,8 +225,8 @@
     }
   ],
   "hero": {
-    "src": "https://images.pexels.com/photos/3309793/pexels-photo-3309793.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
-    "alt": "Bottle of eggnog with berries and a festive cupcake",
-    "caption": "Illustrative holiday serving inspiration · photo by Jill Wellington via Pexels."
+    "src": "/assets/uploads/recipes/homemade-eggnog.webp",
+    "alt": "Homemade eggnog in a glass clasp-lid jar held against an orange background",
+    "caption": "My homemade eggnog."
   }
 }
