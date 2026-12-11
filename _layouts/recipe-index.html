@@ -8,8 +8,8 @@ layout: default
     <div class="media-card-grid">
       {% for item in recipes %}
         {% assign card_title = item.title | capitalize | escape %}
-        {% assign card_image_src = item.image_src %}
-        {% assign card_image_alt = item.image_alt %}
+        {% assign card_image_src = item["image_src"] %}
+        {% assign card_image_alt = item["image_alt"] %}
         {% assign card_summary = item.summary %}
         {% include media_card.html
           url=item.url
