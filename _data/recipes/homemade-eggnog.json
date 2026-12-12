@@ -21,7 +21,7 @@
       "value": "71.1–74°C"
     }
   ],
-  "start_html": "A cooked, yolk-based eggnog made with whole milk and salted butter in place of whipping cream. This is an untested adaptation of a traditional eggnog recipe; the butter emulsion may separate during chilling.",
+  "start_html": "This cooked eggnog uses 80 g salted butter blended into whole milk in place of heavy whipping cream. It is an adaptation; the butter emulsion may separate during chilling.",
   "ingredients": [
     {
       "title": "Eggnog",
@@ -51,7 +51,7 @@
           "amount": "¼ tsp"
         },
         {
-          "name": "Rum (optional)",
+          "name": "Appleton Estate 12-Year-Old Rare Casks Rum (optional)",
           "amount": "60 ml"
         }
       ],
@@ -134,8 +134,8 @@
         },
         {
           "id": "7",
-          "title": "Add vanilla and rum",
-          "body_html": "<p>Off the heat, stir in <strong>¼ tsp vanilla extract</strong> and, if desired, <strong>60 ml rum</strong>. Strain through a clean fine-mesh sieve if available. Rum does not replace safe cooking.</p>",
+          "title": "Add vanilla and Appleton Estate rum",
+          "body_html": "<p>Off the heat, stir in <strong>¼ tsp vanilla extract</strong> and, if desired, <strong>60 ml Appleton Estate 12-Year-Old Rare Casks Rum</strong>. Strain through a clean fine-mesh sieve if available. Rum does not replace safe cooking.</p>",
           "timers": []
         }
       ],
