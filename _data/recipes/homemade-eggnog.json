@@ -1,4 +1,19 @@
 {
+  "nutrition": {
+    "servings": 6,
+    "size": "⅙ batch",
+    "calories": 284,
+    "total_fat": 18.9,
+    "saturated_fat": 10.8,
+    "cholesterol": 221,
+    "sodium": 135,
+    "total_carbohydrate": 22.7,
+    "dietary_fiber": 0,
+    "total_sugars": 22.1,
+    "added_sugars": 16.7,
+    "protein": 6.3,
+    "note": "Calculated without rum. Adding 60 ml of rum to the batch adds about 22 calories per serving, for about 306 calories total per serving."
+  },
   "metrics": [
     {
       "label": "Yield",

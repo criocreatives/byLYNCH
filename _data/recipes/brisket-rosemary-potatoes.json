@@ -1,4 +1,19 @@
 {
+  "nutrition": {
+    "servings": 2,
+    "size": "½ batch",
+    "calories": 796,
+    "total_fat": 47.2,
+    "saturated_fat": 18.3,
+    "cholesterol": 150,
+    "sodium": 1201,
+    "total_carbohydrate": 46.4,
+    "dietary_fiber": 6.3,
+    "total_sugars": 5,
+    "added_sugars": 0.5,
+    "protein": 44.4,
+    "note": "Assumes 150 g of cooked brisket per serving, half the potatoes and onion gravy, and all the bacon fat. Excludes white sauce, green beans and optional butter."
+  },
   "metrics": [
     {
       "label": "Beef",

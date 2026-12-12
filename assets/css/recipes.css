@@ -73,3 +73,18 @@
 @media print{.site-header,.site-footer,.recipe-toolbar,.recipe-tools,.recipe-mobile-timer,.recipe-step-actions,.recipe-return{display:none!important}.recipe-page{width:100%;padding:0}.recipe-columns{display:block}.recipe-step,.recipe-ingredient-group,.recipe-page figure{break-inside:avoid}.recipe-page h2{break-after:avoid}}
 
 .recipe-bottom-ad{margin:36px auto 0;padding:24px 18px 28px;background:#f6f6f6;border-radius:10px;text-align:center;overflow:hidden}.recipe-bottom-ad .bylynch-manual-ad{width:100%;max-width:100%;margin:0 auto}.recipe-bottom-ad .bylynch-manual-ad-label{display:block;margin-bottom:7px;color:#777;font:700 10px/1.35 Lato,Arial,sans-serif;letter-spacing:.15em}.recipe-bottom-ad .adsbygoogle{display:block;max-width:100%;min-width:0;margin:0 auto}
+
+.recipe-facts{box-sizing:border-box;width:100%;max-width:410px;margin:36px auto 0;padding:12px 15px;border:2px solid #111;background:white;color:#111;font:400 16px/1.3 Lato,Arial,sans-serif;break-inside:avoid}
+.recipe-facts h2{margin:0 0 4px;padding:0 0 4px;border-bottom:1px solid;font:900 clamp(26px,8vw,42px)/1 Lato,Arial,sans-serif;letter-spacing:-.04em;color:inherit}
+.facts-serving,.facts-energy{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.facts-serving{border-bottom:9px solid;padding:3px 0 6px;margin-bottom:4px}
+.facts-energy{font-size:28px;font-weight:900;line-height:1.1;border-bottom:5px solid;padding-bottom:4px}
+.facts-energy span{font-size:36px}
+.recipe-facts table{width:100%;border-collapse:collapse;margin:0;border-bottom:6px solid;font:inherit;color:inherit;font-variant-numeric:tabular-nums}
+.recipe-facts th,.recipe-facts td{padding:4px 0;border:0;border-bottom:1px solid;text-align:right;vertical-align:baseline}
+.recipe-facts th:first-child{text-align:left}
+.recipe-facts thead,.facts-note,.recipe-facts>strong{font-size:13px}
+.recipe-facts td{white-space:nowrap;padding-left:5px}
+.recipe-facts td:last-child{font-weight:900}
+.recipe-facts .facts-detail th{font-weight:400;padding-left:12px}
+.facts-note{margin-top:7px}

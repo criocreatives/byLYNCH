@@ -1,4 +1,19 @@
 {
+  "nutrition": {
+    "servings": 4,
+    "size": "¼ batch (about 156 g)",
+    "calories": 136,
+    "total_fat": 8.6,
+    "saturated_fat": 4.9,
+    "cholesterol": 26,
+    "sodium": 61,
+    "total_carbohydrate": 7.1,
+    "dietary_fiber": 0,
+    "total_sugars": 7.1,
+    "added_sugars": 0,
+    "protein": 7.6,
+    "note": "Based on a 623 g strained batch and 40 g of plain whole milk kefir starter. Whey loss and fermentation affect the final values, especially sugars."
+  },
   "metrics": [
     {
       "label": "Whole milk",

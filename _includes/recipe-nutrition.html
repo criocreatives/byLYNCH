@@ -1,0 +1,24 @@
+{% assign facts = include.facts %}
+<section class="recipe-facts" aria-labelledby="nutrition">
+  <h2 id="nutrition">Nutrition Facts</h2>
+  <div>{{ facts.servings }} servings per recipe</div>
+  <div class="facts-serving"><strong>Serving size</strong><strong>{{ facts.size | escape }}</strong></div>
+  <strong>Estimated amount per serving</strong>
+  <div class="facts-energy">Calories <span>{{ facts.calories }}</span></div>
+  <table aria-label="Nutrients per serving">
+    <thead><tr><th scope="col">Nutrient</th><th scope="col">Amount</th><th scope="col">% DV*</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Total Fat</th><td>{{ facts.total_fat }} g</td><td>{{ facts.total_fat | times: 100.0 | divided_by: 78 | round }}%</td></tr>
+      <tr class="facts-detail"><th scope="row">Saturated Fat</th><td>{{ facts.saturated_fat }} g</td><td>{{ facts.saturated_fat | times: 100.0 | divided_by: 20 | round }}%</td></tr>
+      <tr><th scope="row">Cholesterol</th><td>{{ facts.cholesterol }} mg</td><td>{{ facts.cholesterol | times: 100.0 | divided_by: 300 | round }}%</td></tr>
+      <tr><th scope="row">Sodium</th><td>{{ facts.sodium }} mg</td><td>{{ facts.sodium | times: 100.0 | divided_by: 2300 | round }}%</td></tr>
+      <tr><th scope="row">Total Carbohydrate</th><td>{{ facts.total_carbohydrate }} g</td><td>{{ facts.total_carbohydrate | times: 100.0 | divided_by: 275 | round }}%</td></tr>
+      <tr class="facts-detail"><th scope="row">Dietary Fiber</th><td>{{ facts.dietary_fiber }} g</td><td>{{ facts.dietary_fiber | times: 100.0 | divided_by: 28 | round }}%</td></tr>
+      <tr class="facts-detail"><th scope="row">Total Sugars</th><td>{{ facts.total_sugars }} g</td><td>—</td></tr>
+      <tr class="facts-detail"><th scope="row">Added Sugars</th><td>{{ facts.added_sugars }} g</td><td>{{ facts.added_sugars | times: 100.0 | divided_by: 50 | round }}%</td></tr>
+      <tr><th scope="row">Protein</th><td>{{ facts.protein }} g</td><td>—</td></tr>
+    </tbody>
+  </table>
+  <div class="facts-note">* Percent Daily Values (DV) are based on a 2,000 calorie diet. A dash means the percentage is not shown.</div>
+  <div class="facts-note">{{ facts.note | escape }}</div>
+</section>
