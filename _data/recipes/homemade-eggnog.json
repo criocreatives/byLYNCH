@@ -2,22 +2,22 @@
   "nutrition": {
     "servings": 6,
     "size": "⅙ batch",
-    "calories": 284,
-    "total_fat": 18.9,
-    "saturated_fat": 10.8,
-    "cholesterol": 221,
-    "sodium": 135,
-    "total_carbohydrate": 22.7,
-    "dietary_fiber": 0,
-    "total_sugars": 22.1,
-    "added_sugars": 16.7,
-    "protein": 6.3,
-    "note": "Calculated without rum. Adding 60 ml of rum to the batch adds about 22 calories per serving, for about 306 calories total per serving."
+    "calories": 476,
+    "total_fat": 30.5,
+    "saturated_fat": 17.1,
+    "cholesterol": 379,
+    "sodium": 92,
+    "total_carbohydrate": 41.5,
+    "dietary_fiber": 0.04,
+    "total_sugars": 40.9,
+    "added_sugars": 31.7,
+    "protein": 10.7,
+    "note": "Estimated using USDA standard whole milk (3.25% fat), heavy whipping cream (36.1% fat), 170 g egg yolks and granulated sugar, without rum. Adding 60 ml of 43% ABV rum adds approximately 24 calories per serving. Actual values vary by brand and finished yield."
   },
   "metrics": [
     {
       "label": "Yield",
-      "value": "Approx. 850–900 ml"
+      "value": "Approx. 1.4–1.5 L"
     },
     {
       "label": "Prep",
@@ -36,26 +36,26 @@
       "value": "71.1–74°C"
     }
   ],
-  "start_html": "This cooked eggnog uses 80 g salted butter blended into whole milk in place of heavy whipping cream. It is an adaptation; the butter emulsion may separate during chilling.",
+  "start_html": "A cooked eggnog made with whole milk, whipping cream and egg yolks.",
   "ingredients": [
     {
       "title": "Eggnog",
       "items": [
         {
           "name": "Pasteurised whole milk",
-          "amount": "640 ml"
+          "amount": "900 g"
         },
         {
-          "name": "Anchor salted butter",
-          "amount": "80 g"
+          "name": "Whipping cream",
+          "amount": "300 g"
         },
         {
           "name": "Large egg yolks",
-          "amount": "6"
+          "amount": "10"
         },
         {
           "name": "Granulated sugar",
-          "amount": "100 g"
+          "amount": "190 g"
         },
         {
           "name": "Ground nutmeg",
@@ -70,10 +70,10 @@
           "amount": "60 ml"
         }
       ],
-      "note_html": "Do not add extra salt. Use only the yolks; reserve the whites for another dish."
+      "note_html": "Use only the yolks; reserve the whites for another dish."
     }
   ],
-  "ingredient_note_html": "<strong>Equipment:</strong> two bowls, fork or whisk, saucepan, spoon or spatula, immersion blender, food thermometer, larger bowl for an ice bath and a covered storage container. A fine strainer is optional. No egg separator is needed.",
+  "ingredient_note_html": "<strong>Equipment:</strong> two bowls, fork or whisk, saucepan, spoon or spatula, food thermometer, larger bowl for an ice bath and a covered storage container. A fine strainer is optional. No egg separator is needed.",
   "sections": [
     {
       "id": "separate",
@@ -90,7 +90,7 @@
         {
           "id": "1",
           "title": "Lift out the yolk",
-          "body_html": "<p>Gently scoop each yolk into a clean hand and let the white drain through the fingers into the bowl. Transfer the yolk to a separate mixing bowl. Repeat for all six eggs, one at a time. Wash hands and clean surfaces after handling raw eggs.</p>",
+          "body_html": "<p>Gently scoop each yolk into a clean hand and let the white drain through the fingers into the bowl. Transfer the yolk to a separate mixing bowl. Repeat for all ten eggs, one at a time. Wash hands and clean surfaces after handling raw eggs.</p>",
           "timers": []
         },
         {
@@ -104,20 +104,20 @@
     },
     {
       "id": "prepare",
-      "title": "Prepare the milk and yolks",
+      "title": "Prepare the dairy and yolks",
       "timing": "About 10 min",
       "before_html": "",
       "steps": [
         {
           "id": "3",
-          "title": "Melt the butter into the milk",
-          "body_html": "<p>Put <strong>640 ml milk and 80 g salted butter</strong> into a saucepan. Warm gently to about <strong>55–60°C</strong> until the butter melts. Remove from the heat and blend with an immersion blender until evenly emulsified, about 1–2 minutes. Keep the blender head submerged.</p>",
+          "title": "Warm the milk and cream",
+          "body_html": "<p>Combine <strong>900 g whole milk and 300 g whipping cream</strong> in a saucepan. Warm gently to about <strong>55–60°C</strong>, stirring occasionally. Remove from the heat.</p>",
           "timers": []
         },
         {
           "id": "4",
           "title": "Whisk the yolks and sugar",
-          "body_html": "<p>Add <strong>100 g sugar</strong> to the six yolks. Whisk or beat with a fork for about two minutes until the mixture is paler and smooth.</p>",
+          "body_html": "<p>Add <strong>190 g sugar</strong> to the ten yolks. Whisk or beat with a fork for about two minutes until the mixture is paler and smooth.</p>",
           "timers": [
             {
               "minutes": 2,
@@ -129,7 +129,7 @@
         {
           "id": "5",
           "title": "Temper the yolks",
-          "body_html": "<p>While whisking continuously, slowly add about 100 ml of the warm milk mixture to the yolks. Add another 100 ml gradually, then whisk the tempered yolks back into the saucepan.</p>",
+          "body_html": "<p>While whisking continuously, slowly add about 150 ml of the warm dairy mixture to the yolks. Add another 150 ml gradually, then whisk the tempered yolks back into the saucepan.</p>",
           "timers": []
         }
       ],
@@ -189,7 +189,7 @@
         {
           "id": "10",
           "title": "Stir and serve",
-          "body_html": "<p>Shake or stir well before serving. If butter particles appear, briefly blend the cold eggnog with a clean immersion blender. Finish with a little nutmeg if desired.</p>",
+          "body_html": "<p>Shake or stir well before serving. Finish with a little nutmeg if desired.</p>",
           "timers": []
         }
       ],
@@ -199,7 +199,7 @@
       "id": "notes",
       "title": "Storage and troubleshooting",
       "timing": "",
-      "before_html": "<p><strong>Too thick:</strong> stir in a little cold pasteurised milk. <strong>Too thin:</strong> chill fully before adjusting. <strong>Grainy or separated:</strong> blend and strain if needed. <strong>Too sweet or salty:</strong> dilute with milk to taste.</p><p>Keep covered at 4°C or colder and consume within three days. Do not leave eggnog at room temperature for more than two hours, or one hour above 32°C. Do not use smell or texture alone to judge safety.</p>",
+      "before_html": "<p><strong>Too thick:</strong> stir in a little cold pasteurised milk. <strong>Too thin:</strong> chill fully before adjusting. <strong>Grainy or separated:</strong> blend and strain if needed. <strong>Too sweet:</strong> dilute with milk to taste.</p><p>Keep covered at 4°C or colder and consume within three days. Do not leave eggnog at room temperature for more than two hours, or one hour above 32°C. Do not use smell or texture alone to judge safety.</p>",
       "steps": [],
       "after_html": ""
     }
@@ -225,10 +225,6 @@
     {
       "url": "https://tastesbetterfromscratch.com/homemade-eggnog/",
       "label": "Tastes Better From Scratch · Traditional cooked eggnog inspiration"
-    },
-    {
-      "url": "https://www.kingarthurbaking.com/blog/2025/11/17/heavy-cream-substitute",
-      "label": "King Arthur Baking · Milk and butter cream substitute"
     },
     {
       "url": "https://www.fda.gov/food/buy-store-serve-safe-food/serving-safe-buffets",
